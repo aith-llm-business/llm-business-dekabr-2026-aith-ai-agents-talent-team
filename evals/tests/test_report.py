@@ -9,7 +9,7 @@ from evals.report import verify
 
 class ReportTests(unittest.TestCase):
     def setUp(self):
-        path = Path(__file__).resolve().parents[2] / "results/deepseek.json"
+        path = Path(__file__).resolve().parents[2] / "results/checkpoint-2/deepseek.json"
         self.data = json.loads(path.read_text())
 
     def test_published_scores_and_denominators(self):

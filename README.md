@@ -14,9 +14,14 @@
 
 ## Прогресс разработки
 
-[ЧП1](planning/checkpoint-1.md) · [ЧП2](planning/checkpoint-2.md) · [ЧП3](planning/checkpoint-3.md) · [ЧП4](planning/checkpoint-4.md) · [Бэклог](planning/BACKLOG.md)
+| Чекпоинт | Где посмотреть результат | План и критерии |
+|---|---|---|
+| ЧП1 · Задача и контекст | [Бизнес-задача](#бизнес-задача), [границы MVP](#границы-mvp) и [пример обращения до и после внедрения](#как-обрабатывается-обращение-до-и-после-внедрения) | [План ЧП1](planning/checkpoint-1.md) |
+| ЧП2 · Сборка контекста | [Отчёт и выводы](results/checkpoint-2/README.md) · [Все 30 обращений](results/checkpoint-2/cases.md) · [Данные прогона](results/checkpoint-2/deepseek.json) · [Как повторить проверку](#как-повторить-проверку) | [План ЧП2](planning/checkpoint-2.md) |
+| ЧП3 | Результатов пока нет | [План команды](planning/checkpoint-3.md) |
+| ЧП4 | Результатов пока нет | [План команды](planning/checkpoint-4.md) |
 
-В чекпоинтах отслеживаем задачи и фиксируем договорённости. В бэклоге храним идеи и варианты в проработке.
+В [бэклоге](planning/BACKLOG.md) собираем идеи и варианты в проработке.
 
 ## Границы MVP
 
@@ -72,9 +77,9 @@
 
 ## ЧП2 · Сборка контекста
 
-**[Итоговый отчёт ЧП2](results/README.md)** · [Все обращения с эталоном и фактом](results/cases.md) · [Рубрики и источник данных](evals/README.md)
+**[Итоговый отчёт ЧП2](results/checkpoint-2/README.md)** · [Все обращения с эталоном и фактом](results/checkpoint-2/cases.md) · [Рубрики и источник данных](evals/README.md)
 
-В тестовом прогоне DeepSeek V4.1 Flash правильно собрал контекст в **23 из 24 основных обращений (95,8%)**. Все 6 дополнительных проверок пройдены. В основную метрику они не входят.
+В тестовом прогоне DeepSeek V4.1 Flash правильно собрал контекст в **23 из 24 основных обращений (95,8%)**. Отдельно прошли [6 проверок доступа, сбоев и пограничных случаев](results/checkpoint-2/README.md#зачем-нужны-шесть-дополнительных-проверок).
 
 Проверяем, может ли один агент сам найти нужные покупки по русской реплике. Сервер уже установил личность клиента. [LLMAgent](agent/loop.py) получает [системную инструкцию](agent/instructions.txt), [регламент Retail](agent/policy.md) и схемы инструментов. Через [Store](store/README.md) он запрашивает список заказов и читает их по одному. В конце вызывает [`finish_context`](contracts/finish_context.py) с выбранными заказами и позициями. Сервер сверяет их с прочитанными фактами. Изменять магазин на этом шаге нельзя.
 
@@ -100,8 +105,8 @@
 ```bash
 uv venv --python 3.12 .venv
 uv pip install --python .venv/bin/python -r requirements.txt
-.venv/bin/python -m evals.report results/deepseek.json > /tmp/retail-report.md
-diff -u results/cases.md /tmp/retail-report.md
+.venv/bin/python -m evals.report results/checkpoint-2/deepseek.json > /tmp/retail-report.md
+diff -u results/checkpoint-2/cases.md /tmp/retail-report.md
 LOGURU_LEVEL=ERROR .venv/bin/python -m unittest discover -s tests -v
 .venv/bin/python -m unittest discover -s evals/tests -v
 ```
@@ -115,8 +120,8 @@ LOGURU_LEVEL=ERROR .venv/bin/python -m unittest discover -s tests -v
 Прогон через OpenCode тарифицируется. Задайте `OPENCODE_API_KEY` в локальном `.env` по [образцу](.env.example). Провайдер получает русские реплики и сокращённые данные синтетического магазина. Эталоны и номера сценариев остаются у Evals. Используйте новое имя выходного файла для каждого прогона.
 
 ```bash
-uv run --no-project --python .venv/bin/python --env-file .env python -m evals.measure results/repeat.json
-.venv/bin/python -m evals.report results/repeat.json
+uv run --no-project --python .venv/bin/python --env-file .env python -m evals.measure results/checkpoint-2/repeat.json
+.venv/bin/python -m evals.report results/checkpoint-2/repeat.json
 ```
 
 [Измерение](evals/measure.py) запускает до трёх независимых сессий одновременно, внутри каждой вызовы последовательны. Параметр `--workers 1` включает последовательную обработку всех обращений. Внешняя модель может дать другой результат даже при температуре 0.

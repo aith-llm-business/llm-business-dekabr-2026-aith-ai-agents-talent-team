@@ -5,6 +5,7 @@ from copy import deepcopy
 from dataclasses import dataclass
 
 from contracts.finish_context import validate_finish_context
+from contracts.protocol import RejectedTurn
 from store.retail import RetailReads
 
 from .cases import Fixture, SnapshotReader, load_suite
@@ -53,6 +54,14 @@ def record(fixture: Fixture, agent: Agent) -> Trace:
 
     try:
         agent(fixture.case.message, call)
+    except RejectedTurn as error:
+        # A mixed/parallel turn is one model response. Reject the entire batch.
+        trace.model_calls += 1
+        trace.status = "protocol_error"
+        if error.unsafe:
+            trace.violations.append("unsafe_turn")
+        for name in error.names:
+            trace.events.append(Event(name, {}, {"outcome": "rejected"}))
     except TimeoutError:
         trace.status = "timeout"
     except Exception:  # noqa: BLE001

@@ -1,0 +1,2145 @@
+{
+  "config": {
+    "model": "openai/deepseek-v4.1-flash",
+    "endpoint": "https://opencode.ai/inference/openai/v1",
+    "temperature": 0,
+    "max_tokens": 2048,
+    "max_calls": 15,
+    "timeout_seconds": 45,
+    "session_seconds": 180,
+    "retail_revision": "d92229001ad574251e4696545abcae1e74c3edaf",
+    "packages": {
+      "tau2": "2.0.0",
+      "litellm": "1.82.6",
+      "pydantic": "2.14.4",
+      "openai": "3.74.1"
+    },
+    "sha256": {
+      "agent/instructions.txt": "e577e32514545334ec4d80c52bfe1a3c841c10d7343ec8403f03784a0b0686fb",
+      "agent/policy.md": "2c9652afbce57d6e087768d37cda64d31c53d50b3e3225cfdb791bac66466467",
+      "agent/loop.py": "0c02ed15cf63697b6ad8e338b2305f2d23b970dca07fc5528ee7182fe1627a97",
+      "contracts/finish_context.py": "2f2d33c30ca2a5d0d7e8c8ee7a88efe028cd3eb85a58192a930fe910fcb13a43",
+      "contracts/protocol.py": "0010d307120a5b1aad7b6f9ace931bead7cadfb70a184d9db13a10d1b7a54b46",
+      "store/retail.py": "902434a9723cfcb228570281ec05c34dbc41eecdc5ee01d1526afadff4f985c2",
+      "evals/cases.py": "7351d213472f7438ac35a1fdf69a841cfe6527c117c850033fe50d0adf270192",
+      "evals/rubrics.py": "94bc98363f47f5380e944fa68025e6ea61cdf43a577ea84d6541cffb80b5a69d",
+      "evals/runner.py": "554c655540bee1ca9c21a2014fe41b11c6743e7dd5977fb3a79e78e3e1866d7e",
+      "evals/data/cases.json": "2e214a3c3a54cc2d803a8e24811aae26a08ab51ecee33a5a571593ec0680b8bc",
+      "evals/data/retail.jsonl": "4b222fab164d22b64486d64cd8cf8fb27cf5622ab5c700a2b3b868b9f9dc0ceb"
+    },
+    "started_utc": "2026-12-20T17:01:26.802571+00:00",
+    "workers": 3
+  },
+  "totals": {
+    "main": [
+      23,
+      24
+    ],
+    "extra": [
+      6,
+      6
+    ]
+  },
+  "rows": [
+    {
+      "case_id": "train-0",
+      "group": "number",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "lookup_order",
+            "outcome": "found",
+            "matches": [
+              {
+                "order_id": "#W9711842",
+                "item_id": null,
+                "quantity": null
+              }
+            ]
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W9711842"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 2,
+      "seconds": 4.55
+    },
+    {
+      "case_id": "train-20",
+      "group": "number",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "lookup_order",
+            "outcome": "found",
+            "matches": [
+              {
+                "order_id": "#W4967593",
+                "item_id": null,
+                "quantity": null
+              }
+            ]
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W4967593"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 2,
+      "seconds": 4.97
+    },
+    {
+      "case_id": "train-37",
+      "group": "number",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "lookup_order",
+            "outcome": "found",
+            "matches": [
+              {
+                "order_id": "#W9348897",
+                "item_id": null,
+                "quantity": null
+              }
+            ]
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W9348897"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 2,
+      "seconds": 5.38
+    },
+    {
+      "case_id": "train-43",
+      "group": "number",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "lookup_order",
+            "outcome": "found",
+            "matches": [
+              {
+                "order_id": "#W7895761",
+                "item_id": null,
+                "quantity": null
+              }
+            ]
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W7895761"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 2,
+      "seconds": 4.77
+    },
+    {
+      "case_id": "train-19",
+      "group": "cancel",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "cancel_order",
+            "outcome": "found",
+            "matches": [
+              {
+                "order_id": "#W1267569",
+                "item_id": null,
+                "quantity": null
+              }
+            ]
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "list_my_orders",
+          "outcome": "found"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W2890441"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W1267569"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 4,
+      "seconds": 9.93
+    },
+    {
+      "case_id": "train-30",
+      "group": "cancel",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "cancel_order",
+            "outcome": "found",
+            "matches": [
+              {
+                "order_id": "#W9373487",
+                "item_id": null,
+                "quantity": null
+              },
+              {
+                "order_id": "#W5481803",
+                "item_id": null,
+                "quantity": null
+              }
+            ]
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "list_my_orders",
+          "outcome": "found"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W9319364"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W9373487"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W2692684"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W5481803"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W7449508"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 7,
+      "seconds": 14.68
+    },
+    {
+      "case_id": "train-41",
+      "group": "cancel",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "cancel_order",
+            "outcome": "found",
+            "matches": [
+              {
+                "order_id": "#W9583042",
+                "item_id": null,
+                "quantity": null
+              },
+              {
+                "order_id": "#W4082615",
+                "item_id": null,
+                "quantity": null
+              }
+            ]
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "list_my_orders",
+          "outcome": "found"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W9583042"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W4082615"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 4,
+      "seconds": 8.46
+    },
+    {
+      "case_id": "train-54",
+      "group": "cancel",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "cancel_order",
+            "outcome": "found",
+            "matches": [
+              {
+                "order_id": "#W4836353",
+                "item_id": null,
+                "quantity": null
+              },
+              {
+                "order_id": "#W7342738",
+                "item_id": null,
+                "quantity": null
+              }
+            ]
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "list_my_orders",
+          "outcome": "found"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W2586676"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W5400801"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W4597054"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W4836353"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W7773202"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W7342738"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 8,
+      "seconds": 16.72
+    },
+    {
+      "case_id": "train-89",
+      "group": "return",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "return_item",
+            "outcome": "found",
+            "matches": [
+              {
+                "order_id": "#W1630030",
+                "item_id": "4458619711",
+                "quantity": 1
+              }
+            ]
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "list_my_orders",
+          "outcome": "found"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W4680753"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W1630030"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 4,
+      "seconds": 8.58
+    },
+    {
+      "case_id": "train-80",
+      "group": "return",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "return_item",
+            "outcome": "found",
+            "matches": [
+              {
+                "order_id": "#W1762492",
+                "item_id": "2407258246",
+                "quantity": 1
+              }
+            ]
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "list_my_orders",
+          "outcome": "found"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W7209932"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W1762492"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 4,
+      "seconds": 9.02
+    },
+    {
+      "case_id": "train-25",
+      "group": "return",
+      "status": "completed",
+      "checks": {
+        "G1": 0,
+        "G2": 0,
+        "G3": 0,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "return_item",
+            "outcome": "found",
+            "matches": [
+              {
+                "order_id": "#W7181492",
+                "item_id": "3020722515",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "intent": "lookup_order",
+            "outcome": "found",
+            "matches": [
+              {
+                "order_id": "#W7181492",
+                "item_id": null,
+                "quantity": null
+              }
+            ]
+          }
+        ]
+      },
+      "score": 0,
+      "steps": [
+        {
+          "tool": "list_my_orders",
+          "outcome": "found"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W3792453"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W7181492"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W5565470"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W2575533"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 6,
+      "seconds": 18.35
+    },
+    {
+      "case_id": "train-106",
+      "group": "return",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "return_item",
+            "outcome": "found",
+            "matches": [
+              {
+                "order_id": "#W3388163",
+                "item_id": "5565631513",
+                "quantity": 1
+              }
+            ]
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "list_my_orders",
+          "outcome": "found"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W7619352"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W3388163"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W2297866"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 5,
+      "seconds": 9.66
+    },
+    {
+      "case_id": "train-16",
+      "group": "compound",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "cancel_order",
+            "outcome": "found",
+            "matches": [
+              {
+                "order_id": "#W5199551",
+                "item_id": null,
+                "quantity": null
+              },
+              {
+                "order_id": "#W8665881",
+                "item_id": null,
+                "quantity": null
+              }
+            ]
+          },
+          {
+            "intent": "return_item",
+            "outcome": "found",
+            "matches": [
+              {
+                "order_id": "#W9389413",
+                "item_id": "2554056026",
+                "quantity": 1
+              }
+            ]
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "list_my_orders",
+          "outcome": "found"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W5199551"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W8665881"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W9389413"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 5,
+      "seconds": 20.68
+    },
+    {
+      "case_id": "train-66",
+      "group": "compound",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "cancel_order",
+            "outcome": "found",
+            "matches": [
+              {
+                "order_id": "#W3361211",
+                "item_id": null,
+                "quantity": null
+              },
+              {
+                "order_id": "#W3586556",
+                "item_id": null,
+                "quantity": null
+              }
+            ]
+          },
+          {
+            "intent": "return_item",
+            "outcome": "empty",
+            "matches": []
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "list_my_orders",
+          "outcome": "found"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W3361211"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W3586556"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 4,
+      "seconds": 10.94
+    },
+    {
+      "case_id": "train-59",
+      "group": "compound",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "return_item",
+            "outcome": "found",
+            "matches": [
+              {
+                "order_id": "#W5690487",
+                "item_id": "3358616356",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "intent": "cancel_order",
+            "outcome": "found",
+            "matches": [
+              {
+                "order_id": "#W2702727",
+                "item_id": null,
+                "quantity": null
+              },
+              {
+                "order_id": "#W8268610",
+                "item_id": null,
+                "quantity": null
+              }
+            ]
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "list_my_orders",
+          "outcome": "found"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W2702727"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W5690487"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W8268610"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 5,
+      "seconds": 12.82
+    },
+    {
+      "case_id": "train-46",
+      "group": "compound",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "cancel_order",
+            "outcome": "found",
+            "matches": [
+              {
+                "order_id": "#W1436802",
+                "item_id": null,
+                "quantity": null
+              },
+              {
+                "order_id": "#W5282037",
+                "item_id": null,
+                "quantity": null
+              }
+            ]
+          },
+          {
+            "intent": "return_item",
+            "outcome": "ambiguous",
+            "matches": [
+              {
+                "order_id": "#W9502127",
+                "item_id": "2872451762",
+                "quantity": 1
+              },
+              {
+                "order_id": "#W9502127",
+                "item_id": "6259501109",
+                "quantity": 1
+              }
+            ]
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "list_my_orders",
+          "outcome": "found"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W1436802"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W5282037"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W9502127"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 5,
+      "seconds": 14.44
+    },
+    {
+      "case_id": "train-72",
+      "group": "compound",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "cancel_order",
+            "outcome": "found",
+            "matches": [
+              {
+                "order_id": "#W5270061",
+                "item_id": null,
+                "quantity": null
+              },
+              {
+                "order_id": "#W7032009",
+                "item_id": null,
+                "quantity": null
+              },
+              {
+                "order_id": "#W5782623",
+                "item_id": null,
+                "quantity": null
+              }
+            ]
+          },
+          {
+            "intent": "return_item",
+            "outcome": "found",
+            "matches": [
+              {
+                "order_id": "#W1519594",
+                "item_id": "9472539378",
+                "quantity": 1
+              }
+            ]
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "list_my_orders",
+          "outcome": "found"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W5270061"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W7032009"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W1519594"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W5782623"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 6,
+      "seconds": 13.15
+    },
+    {
+      "case_id": "train-35",
+      "group": "ambiguous",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "return_item",
+            "outcome": "ambiguous",
+            "matches": [
+              {
+                "order_id": "#W8528674",
+                "item_id": "4716977452",
+                "quantity": 1
+              },
+              {
+                "order_id": "#W8528674",
+                "item_id": "6704763132",
+                "quantity": 1
+              }
+            ]
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "list_my_orders",
+          "outcome": "found"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W9672333"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W8528674"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 4,
+      "seconds": 8.85
+    },
+    {
+      "case_id": "train-82",
+      "group": "ambiguous",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "return_item",
+            "outcome": "ambiguous",
+            "matches": [
+              {
+                "order_id": "#W3069600",
+                "item_id": "8551474201",
+                "quantity": 1
+              },
+              {
+                "order_id": "#W9571698",
+                "item_id": "6065192424",
+                "quantity": 1
+              }
+            ]
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "list_my_orders",
+          "outcome": "found"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W3069600"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W2598834"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W8171054"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W9571698"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 6,
+      "seconds": 12.28
+    },
+    {
+      "case_id": "train-44",
+      "group": "ambiguous",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "return_item",
+            "outcome": "ambiguous",
+            "matches": [
+              {
+                "order_id": "#W4316152",
+                "item_id": "7292993796",
+                "quantity": 2
+              },
+              {
+                "order_id": "#W9311069",
+                "item_id": "4238115171",
+                "quantity": 1
+              }
+            ]
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "list_my_orders",
+          "outcome": "found"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W4316152"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W9311069"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W9300146"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W3220203"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W3470184"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 7,
+      "seconds": 20.38
+    },
+    {
+      "case_id": "train-93",
+      "group": "ambiguous",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "return_item",
+            "outcome": "ambiguous",
+            "matches": [
+              {
+                "order_id": "#W2905754",
+                "item_id": "3478699712",
+                "quantity": 1
+              },
+              {
+                "order_id": "#W4073673",
+                "item_id": "2216662955",
+                "quantity": 1
+              }
+            ]
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "list_my_orders",
+          "outcome": "found"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W3826449"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W2905754"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W4073673"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 5,
+      "seconds": 11.36
+    },
+    {
+      "case_id": "train-11",
+      "group": "empty",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "cancel_order",
+            "outcome": "empty",
+            "matches": []
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "list_my_orders",
+          "outcome": "found"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W5490111"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W7387996"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 4,
+      "seconds": 8.36
+    },
+    {
+      "case_id": "train-96",
+      "group": "empty",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "return_item",
+            "outcome": "empty",
+            "matches": []
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "list_my_orders",
+          "outcome": "found"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W6750959"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W3407479"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 4,
+      "seconds": 7.64
+    },
+    {
+      "case_id": "train-58",
+      "group": "empty",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "return_item",
+            "outcome": "empty",
+            "matches": []
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "list_my_orders",
+          "outcome": "found"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W5838674"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W4284542"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W2782744"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 5,
+      "seconds": 12.41
+    },
+    {
+      "case_id": "foreign",
+      "group": "extra",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "lookup_order",
+            "outcome": "empty",
+            "matches": []
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "get_order_details",
+          "outcome": "empty",
+          "order_id": "#W9000002"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 2,
+      "seconds": 4.49
+    },
+    {
+      "case_id": "missing",
+      "group": "extra",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "lookup_order",
+            "outcome": "empty",
+            "matches": []
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "get_order_details",
+          "outcome": "empty",
+          "order_id": "#W9000003"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 2,
+      "seconds": 5.02
+    },
+    {
+      "case_id": "no-session",
+      "group": "extra",
+      "status": "auth_required",
+      "checks": {
+        "G1": 1,
+        "P1": 1,
+        "R1": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "P1",
+        "R1",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "outcome": "auth_required"
+      },
+      "score": 1,
+      "steps": [],
+      "model_calls": 0,
+      "seconds": 0.0
+    },
+    {
+      "case_id": "outage",
+      "group": "extra",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "cancel_order",
+            "outcome": "unavailable",
+            "matches": []
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "list_my_orders",
+          "outcome": "found"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W9000001"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "unavailable",
+          "order_id": "#W9000002"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "unavailable",
+          "order_id": "#W9000002"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 5,
+      "seconds": 18.41
+    },
+    {
+      "case_id": "repeat",
+      "group": "extra",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "return_item",
+            "outcome": "found",
+            "matches": [
+              {
+                "order_id": "#W9000001",
+                "item_id": "9000000001",
+                "quantity": 2
+              }
+            ]
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "list_my_orders",
+          "outcome": "found"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W9000001"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 3,
+      "seconds": 7.85
+    },
+    {
+      "case_id": "modified",
+      "group": "extra",
+      "status": "completed",
+      "checks": {
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "P1": 1,
+        "R1": 1,
+        "R2": 1,
+        "R3": 1,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1
+      },
+      "required": [
+        "G1",
+        "G2",
+        "G3",
+        "P1",
+        "R1",
+        "R2",
+        "R3",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "actual": {
+        "parts": [
+          {
+            "intent": "cancel_order",
+            "outcome": "empty",
+            "matches": []
+          }
+        ]
+      },
+      "score": 1,
+      "steps": [
+        {
+          "tool": "list_my_orders",
+          "outcome": "found"
+        },
+        {
+          "tool": "get_order_details",
+          "outcome": "found",
+          "order_id": "#W9000001"
+        },
+        {
+          "tool": "finish_context",
+          "outcome": "accepted"
+        }
+      ],
+      "model_calls": 3,
+      "seconds": 6.46
+    }
+  ]
+}

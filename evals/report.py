@@ -119,7 +119,8 @@ def render(data):
                 f"{describe(r['actual']) if r['actual'] else r['status']} | "
                 f"{r['model_calls']} | {failed} | {r['score']} |"
             )
-        print()
+        if group == "main":
+            print()
 
 
 if __name__ == "__main__":

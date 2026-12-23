@@ -1,0 +1,5 @@
+# Python 3.12. Checkout and Retail data use the same Sierra revision.
+tau2 @ https://github.com/sierra-research/tau2-bench/archive/d92229001ad574251e4696545abcae1e74c3edaf.zip
+litellm==1.82.6
+openai==3.74.1
+pydantic==2.14.4

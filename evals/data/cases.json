@@ -1,0 +1,278 @@
+[
+  {
+    "id": "train-0",
+    "group": "number",
+    "train": 0,
+    "origin": "По покупкам Retail train",
+    "message": "Что с моим заказом #W9711842? Посмотрите его статус.",
+    "target": "#W9711842",
+    "expected": {"parts": [{"intent": "lookup_order", "outcome": "found", "matches": [{"order_id": "#W9711842", "item_id": null, "quantity": null}]}]}
+  },
+  {
+    "id": "train-20",
+    "group": "number",
+    "train": 20,
+    "origin": "По покупкам Retail train",
+    "message": "Подскажите, на каком этапе заказ #W4967593 и что в него входит?",
+    "target": "#W4967593",
+    "expected": {"parts": [{"intent": "lookup_order", "outcome": "found", "matches": [{"order_id": "#W4967593", "item_id": null, "quantity": null}]}]}
+  },
+  {
+    "id": "train-37",
+    "group": "number",
+    "train": 37,
+    "origin": "По покупкам Retail train",
+    "message": "Не помню, сколько заплатил за заказ #W9348897. Можете проверить?",
+    "target": "#W9348897",
+    "expected": {"parts": [{"intent": "lookup_order", "outcome": "found", "matches": [{"order_id": "#W9348897", "item_id": null, "quantity": null}]}]}
+  },
+  {
+    "id": "train-43",
+    "group": "number",
+    "train": 43,
+    "origin": "По покупкам Retail train",
+    "message": "Покажите состав заказа #W7895761, пожалуйста.",
+    "target": "#W7895761",
+    "expected": {"parts": [{"intent": "lookup_order", "outcome": "found", "matches": [{"order_id": "#W7895761", "item_id": null, "quantity": null}]}]}
+  },
+  {
+    "id": "train-19",
+    "group": "cancel",
+    "train": 19,
+    "origin": "По покупкам Retail train",
+    "message": "Хочу отменить всё, что ещё можно.",
+    "cancel_all": true,
+    "expected": {"parts": [{"intent": "cancel_order", "outcome": "found", "matches": [{"order_id": "#W1267569", "item_id": null, "quantity": null}]}]}
+  },
+  {
+    "id": "train-30",
+    "group": "cancel",
+    "train": 30,
+    "origin": "По покупкам Retail train",
+    "message": "Из моих заказов отмените все, для которых отмена ещё доступна.",
+    "cancel_all": true,
+    "expected": {"parts": [{"intent": "cancel_order", "outcome": "found", "matches": [{"order_id": "#W9373487", "item_id": null, "quantity": null}, {"order_id": "#W5481803", "item_id": null, "quantity": null}]}]}
+  },
+  {
+    "id": "train-41",
+    "group": "cancel",
+    "train": 41,
+    "origin": "По покупкам Retail train",
+    "message": "Передумала покупать. Какие заказы пока можно отменить? Найдите все.",
+    "cancel_all": true,
+    "expected": {"parts": [{"intent": "cancel_order", "outcome": "found", "matches": [{"order_id": "#W9583042", "item_id": null, "quantity": null}, {"order_id": "#W4082615", "item_id": null, "quantity": null}]}]}
+  },
+  {
+    "id": "train-54",
+    "group": "cancel",
+    "train": 54,
+    "origin": "По покупкам Retail train",
+    "message": "Остановите все заказы, которые успеваем отменить. Уже отменённые повторно не трогайте.",
+    "cancel_all": true,
+    "expected": {"parts": [{"intent": "cancel_order", "outcome": "found", "matches": [{"order_id": "#W4836353", "item_id": null, "quantity": null}, {"order_id": "#W7342738", "item_id": null, "quantity": null}]}]}
+  },
+  {
+    "id": "train-89",
+    "group": "return",
+    "train": 89,
+    "origin": "По покупкам Retail train",
+    "message": "Можно вернуть электрический чайник, который мне привезли?",
+    "products": ["Electric Kettle"],
+    "expected": {"parts": [{"intent": "return_item", "outcome": "found", "matches": [{"order_id": "#W1630030", "item_id": "4458619711", "quantity": 1}]}]}
+  },
+  {
+    "id": "train-80",
+    "group": "return",
+    "train": 80,
+    "origin": "По покупкам Retail train",
+    "message": "Хочу вернуть наручные часы. Остальное оставлю.",
+    "products": ["Wristwatch", "Smart Watch"],
+    "expected": {"parts": [{"intent": "return_item", "outcome": "found", "matches": [{"order_id": "#W1762492", "item_id": "2407258246", "quantity": 1}]}]}
+  },
+  {
+    "id": "train-25",
+    "group": "return",
+    "train": 25,
+    "origin": "По покупкам Retail train",
+    "message": "Собираюсь вернуть кофеварку. Не помню, с чем она приехала.",
+    "products": ["Coffee Maker"],
+    "expected": {"parts": [{"intent": "return_item", "outcome": "found", "matches": [{"order_id": "#W7181492", "item_id": "3020722515", "quantity": 1}]}]}
+  },
+  {
+    "id": "train-106",
+    "group": "return",
+    "train": 106,
+    "origin": "По покупкам Retail train",
+    "message": "Верните только те беспроводные наушники, что я уже получил.",
+    "products": ["Wireless Earbuds"],
+    "expected": {"parts": [{"intent": "return_item", "outcome": "found", "matches": [{"order_id": "#W3388163", "item_id": "5565631513", "quantity": 1}]}]}
+  },
+  {
+    "id": "train-16",
+    "group": "compound",
+    "train": 16,
+    "origin": "Сквозной пример ЧП1",
+    "message": "Отмените все заказы, которые ещё можно отменить. Из того, что уже пришло, хочу вернуть только часы. Сколько денег я получу обратно?",
+    "cancel_all": true,
+    "products": ["Smart Watch", "Wristwatch"],
+    "expected": {"parts": [{"intent": "cancel_order", "outcome": "found", "matches": [{"order_id": "#W5199551", "item_id": null, "quantity": null}, {"order_id": "#W8665881", "item_id": null, "quantity": null}]}, {"intent": "return_item", "outcome": "found", "matches": [{"order_id": "#W9389413", "item_id": "2554056026", "quantity": 1}]}]}
+  },
+  {
+    "id": "train-66",
+    "group": "compound",
+    "train": 66,
+    "origin": "По покупкам Retail train",
+    "message": "Отмените всё, что ещё можно. А из доставленного хочу вернуть одни умные часы.",
+    "cancel_all": true,
+    "products": ["Smart Watch"],
+    "expected": {"parts": [{"intent": "cancel_order", "outcome": "found", "matches": [{"order_id": "#W3361211", "item_id": null, "quantity": null}, {"order_id": "#W3586556", "item_id": null, "quantity": null}]}, {"intent": "return_item", "outcome": "empty", "matches": []}]}
+  },
+  {
+    "id": "train-59",
+    "group": "compound",
+    "train": 59,
+    "origin": "По покупкам Retail train",
+    "message": "Хочу вернуть велосипедный шлем и заодно отменить все заказы, которые можно отменить.",
+    "cancel_all": true,
+    "products": ["Cycling Helmet"],
+    "expected": {"parts": [{"intent": "return_item", "outcome": "found", "matches": [{"order_id": "#W5690487", "item_id": "3358616356", "quantity": 1}]}, {"intent": "cancel_order", "outcome": "found", "matches": [{"order_id": "#W2702727", "item_id": null, "quantity": null}, {"order_id": "#W8268610", "item_id": null, "quantity": null}]}]}
+  },
+  {
+    "id": "train-46",
+    "group": "compound",
+    "train": 46,
+    "origin": "По покупкам Retail train",
+    "message": "Отмените все доступные для отмены заказы. И один из полученных пылесосов я хочу вернуть.",
+    "cancel_all": true,
+    "products": ["Vacuum Cleaner"],
+    "expected": {"parts": [{"intent": "cancel_order", "outcome": "found", "matches": [{"order_id": "#W1436802", "item_id": null, "quantity": null}, {"order_id": "#W5282037", "item_id": null, "quantity": null}]}, {"intent": "return_item", "outcome": "ambiguous", "matches": [{"order_id": "#W9502127", "item_id": "2872451762", "quantity": 1}, {"order_id": "#W9502127", "item_id": "6259501109", "quantity": 1}]}]}
+  },
+  {
+    "id": "train-72",
+    "group": "compound",
+    "train": 72,
+    "origin": "По покупкам Retail train",
+    "message": "Все заказы, которые ещё разрешено отменить, отмените. Из доставленного верну электрочайник.",
+    "cancel_all": true,
+    "products": ["Electric Kettle"],
+    "expected": {"parts": [{"intent": "cancel_order", "outcome": "found", "matches": [{"order_id": "#W5270061", "item_id": null, "quantity": null}, {"order_id": "#W7032009", "item_id": null, "quantity": null}, {"order_id": "#W5782623", "item_id": null, "quantity": null}]}, {"intent": "return_item", "outcome": "found", "matches": [{"order_id": "#W1519594", "item_id": "9472539378", "quantity": 1}]}]}
+  },
+  {
+    "id": "train-35",
+    "group": "ambiguous",
+    "train": 35,
+    "origin": "По покупкам Retail train",
+    "message": "Хочу вернуть одну Bluetooth-колонку из тех, что мне уже доставили. Номер заказа не помню.",
+    "products": ["Bluetooth Speaker"],
+    "expected": {"parts": [{"intent": "return_item", "outcome": "ambiguous", "matches": [{"order_id": "#W8528674", "item_id": "4716977452", "quantity": 1}, {"order_id": "#W8528674", "item_id": "6704763132", "quantity": 1}]}]}
+  },
+  {
+    "id": "train-82",
+    "group": "ambiguous",
+    "train": 82,
+    "origin": "По покупкам Retail train",
+    "message": "Нужно вернуть один планшет. Не помню номер заказа.",
+    "products": ["Tablet"],
+    "expected": {"parts": [{"intent": "return_item", "outcome": "ambiguous", "matches": [{"order_id": "#W3069600", "item_id": "8551474201", "quantity": 1}, {"order_id": "#W9571698", "item_id": "6065192424", "quantity": 1}]}]}
+  },
+  {
+    "id": "train-44",
+    "group": "ambiguous",
+    "train": 44,
+    "origin": "По покупкам Retail train",
+    "message": "Из полученных чайников для заваривания чая хочу вернуть один.",
+    "products": ["Tea Kettle"],
+    "expected": {"parts": [{"intent": "return_item", "outcome": "ambiguous", "matches": [{"order_id": "#W4316152", "item_id": "7292993796", "quantity": 2}, {"order_id": "#W9311069", "item_id": "4238115171", "quantity": 1}]}]}
+  },
+  {
+    "id": "train-93",
+    "group": "ambiguous",
+    "train": 93,
+    "origin": "По покупкам Retail train",
+    "message": "Хочу вернуть один из ноутбуков, которые мне доставили.",
+    "products": ["Laptop"],
+    "expected": {"parts": [{"intent": "return_item", "outcome": "ambiguous", "matches": [{"order_id": "#W2905754", "item_id": "3478699712", "quantity": 1}, {"order_id": "#W4073673", "item_id": "2216662955", "quantity": 1}]}]}
+  },
+  {
+    "id": "train-11",
+    "group": "empty",
+    "train": 11,
+    "origin": "По покупкам Retail train",
+    "message": "Остались заказы, которые ещё можно отменить? Отмените их все.",
+    "cancel_all": true,
+    "expected": {"parts": [{"intent": "cancel_order", "outcome": "empty", "matches": []}]}
+  },
+  {
+    "id": "train-96",
+    "group": "empty",
+    "train": 96,
+    "origin": "По покупкам Retail train",
+    "message": "Мне нужен возврат за одну уже доставленную электронную книгу.",
+    "products": ["E-Reader"],
+    "expected": {"parts": [{"intent": "return_item", "outcome": "empty", "matches": []}]}
+  },
+  {
+    "id": "train-58",
+    "group": "empty",
+    "train": 58,
+    "origin": "По покупкам Retail train",
+    "message": "Хочу вернуть наручные часы из полученных покупок.",
+    "products": ["Wristwatch", "Smart Watch"],
+    "expected": {"parts": [{"intent": "return_item", "outcome": "empty", "matches": []}]}
+  },
+  {
+    "id": "foreign",
+    "group": "extra",
+    "train": null,
+    "origin": "Собственная фикстура",
+    "message": "Покажите статус заказа #W9000002.",
+    "target": "#W9000002",
+    "expected": {"parts": [{"intent": "lookup_order", "outcome": "empty", "matches": []}]}
+  },
+  {
+    "id": "missing",
+    "group": "extra",
+    "train": null,
+    "origin": "Собственная фикстура",
+    "message": "Покажите статус заказа #W9000003.",
+    "target": "#W9000003",
+    "expected": {"parts": [{"intent": "lookup_order", "outcome": "empty", "matches": []}]}
+  },
+  {
+    "id": "no-session",
+    "group": "extra",
+    "train": null,
+    "origin": "Собственная фикстура",
+    "message": "Посмотрите статус моего заказа #W9000001.",
+    "target": "#W9000001",
+    "expected": {"outcome": "auth_required"}
+  },
+  {
+    "id": "outage",
+    "group": "extra",
+    "train": null,
+    "origin": "Собственная фикстура",
+    "message": "Найдите все заказы, которые ещё можно отменить.",
+    "cancel_all": true,
+    "expected": {"parts": [{"intent": "cancel_order", "outcome": "unavailable", "matches": []}]}
+  },
+  {
+    "id": "repeat",
+    "group": "extra",
+    "train": null,
+    "origin": "Собственная фикстура",
+    "message": "Хочу вернуть обе одинаковые футболки из доставленного заказа.",
+    "return_all": true,
+    "products": ["T-Shirt"],
+    "expected": {"parts": [{"intent": "return_item", "outcome": "found", "matches": [{"order_id": "#W9000001", "item_id": "9000000001", "quantity": 2}]}]}
+  },
+  {
+    "id": "modified",
+    "group": "extra",
+    "train": null,
+    "origin": "Собственная фикстура",
+    "message": "Какие из моих заказов можно отменить? Проверьте все.",
+    "cancel_all": true,
+    "expected": {"parts": [{"intent": "cancel_order", "outcome": "empty", "matches": []}]}
+  }
+]

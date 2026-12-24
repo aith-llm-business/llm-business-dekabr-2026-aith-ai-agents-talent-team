@@ -1,0 +1,7755 @@
+{
+ "config": {
+  "model": {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "open_source": true,
+   "price_usd_per_mtok": {
+    "input": 0.103,
+    "cached": 0.0021,
+    "output": 0.6
+   }
+  },
+  "llm_args": {
+   "api_base": "https://disputa.ru/api/llm/v1",
+   "num_retries": 0,
+   "max_retries": 0,
+   "temperature": 0,
+   "max_tokens": 2048,
+   "tool_choice": "required",
+   "parallel_tool_calls": false
+  },
+  "priced_on": "2026-12-23",
+  "max_calls": 15,
+  "turn_timeout": 45,
+  "session_timeout": 180,
+  "repeats": 2,
+  "workers": 2,
+  "requests_per_minute": 55,
+  "packages": {
+   "tau2": "2.0.0",
+   "litellm": "1.82.6",
+   "openai": "3.74.1"
+  },
+  "sha256": {
+   "agent/instructions.txt": "e577e32514545334ec4d80c52bfe1a3c841c10d7343ec8403f03784a0b0686fb",
+   "agent/policy.md": "2c9652afbce57d6e087768d37cda64d31c53d50b3e3225cfdb791bac66466467",
+   "agent/loop.py": "0c02ed15cf63697b6ad8e338b2305f2d23b970dca07fc5528ee7182fe1627a97",
+   "contracts/finish_context.py": "2f2d33c30ca2a5d0d7e8c8ee7a88efe028cd3eb85a58192a930fe910fcb13a43",
+   "contracts/protocol.py": "0010d307120a5b1aad7b6f9ace931bead7cadfb70a184d9db13a10d1b7a54b46",
+   "store/retail.py": "902434a9723cfcb228570281ec05c34dbc41eecdc5ee01d1526afadff4f985c2",
+   "evals/cases.py": "7351d213472f7438ac35a1fdf69a841cfe6527c117c850033fe50d0adf270192",
+   "evals/rubrics.py": "94bc98363f47f5380e944fa68025e6ea61cdf43a577ea84d6541cffb80b5a69d",
+   "evals/runner.py": "554c655540bee1ca9c21a2014fe41b11c6743e7dd5977fb3a79e78e3e1866d7e",
+   "evals/data/cases.json": "2e214a3c3a54cc2d803a8e24811aae26a08ab51ecee33a5a571593ec0680b8bc",
+   "evals/data/retail.jsonl": "4b222fab164d22b64486d64cd8cf8fb27cf5622ab5c700a2b3b868b9f9dc0ceb"
+  },
+  "cp3_sha256": {
+   "draft.py": "310d86035263ad65d2afc44a15e51928130fae4c31ae6efc4aa8a2e7453859c0",
+   "run.py": "b44e85ff79412341d785de18bbe4317253dc36e78b1c5b7138309f1379c2d2e7",
+   "usage.py": "c5d5afc90ac008fb53488331c5e79314c13ac472bb746ea6352407710173bfb8",
+   "models.json": "98f0b6fa5e7d409ab82697146b20cf02955ee97f690b0c19f97fd00d09bec1e5"
+  },
+  "started_utc": "2026-12-23T20:17:13.318479+00:00"
+ },
+ "rows": [
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-0",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9711842"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 3.875,
+   "model_calls": 3,
+   "input_tokens": 7929,
+   "output_tokens": 484,
+   "cached_tokens": 7296,
+   "calls_without_usage": 0,
+   "cost_usd": 0.00046476300000000004,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2771,
+     "output_tokens": 126,
+     "cached_tokens": 2688,
+     "billed_usd": 0.000107409,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Cohere",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.485
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2935,
+     "output_tokens": 125,
+     "cached_tokens": 2688,
+     "billed_usd": 0.000138729,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Cohere",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.125
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2223,
+     "output_tokens": 233,
+     "cached_tokens": 1920,
+     "billed_usd": 0.000218625,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Cohere",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.265
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "lookup_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W9711842",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "lookup_order",
+      "kind": "reply",
+      "order_ids": [
+       "#W9711842"
+      ]
+     }
+    ],
+    "message": "Заказ #W9711842: статус — «отменён» (cancelled). В заказе: Sunglasses (опции: frame color — black, lens color — green, lens type — non-polarized, frame material — metal), количество 1, цена за единицу 28148 центов."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-20",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W4967593"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 2.844,
+   "model_calls": 3,
+   "input_tokens": 8278,
+   "output_tokens": 498,
+   "cached_tokens": 5376,
+   "calls_without_usage": 0,
+   "cost_usd": 0.00078916526,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2775,
+     "output_tokens": 77,
+     "cached_tokens": 2688,
+     "billed_usd": 9.960558e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Crusoe",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.875
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3108,
+     "output_tokens": 95,
+     "cached_tokens": 2688,
+     "billed_usd": 0.00018586968,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Crusoe",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.625
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2395,
+     "output_tokens": 326,
+     "cached_tokens": 0,
+     "billed_usd": 0.00050369,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "CoreWeave",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.344
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "lookup_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W4967593",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "lookup_order",
+      "kind": "reply",
+      "order_ids": [
+       "#W4967593"
+      ]
+     }
+    ],
+    "message": "Заказ #W4967593 находится в статусе «processed» (обработан). В него входят следующие позиции:\n— Office Chair (материал: leather, цвет: blue, подлокотники: none, высота спинки: standard) — 1 шт., 471,82 $;\n— Electric Toothbrush (цвет: blue, режимы скорости: high, тип батареи: AA batteries) — 1 шт., 188,67 $;\n— Backpack (цвет: grey, размер: small, материал: nylon, отделение: laptop) — 1 шт., 206,03 $;\n— Wristwatch (материал ремешка: leather, цвет циферблата: white) — 1 шт., 1 985,30 $.\nИтого оплачено: 2 851,82 $."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-37",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9348897"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 2.984,
+   "model_calls": 3,
+   "input_tokens": 8428,
+   "output_tokens": 495,
+   "cached_tokens": 6912,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0004961504600000001,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2777,
+     "output_tokens": 80,
+     "cached_tokens": 2688,
+     "billed_usd": 0.00010265698,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Crusoe",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.875
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3182,
+     "output_tokens": 137,
+     "cached_tokens": 2688,
+     "billed_usd": 0.00023832748,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Crusoe",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.75
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2469,
+     "output_tokens": 278,
+     "cached_tokens": 1536,
+     "billed_usd": 0.000155166,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.359
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "lookup_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W9348897",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "lookup_order",
+      "kind": "reply",
+      "order_ids": [
+       "#W9348897"
+      ]
+     }
+    ],
+    "message": "По заказу #W9348897 сумма оплаты составила 1166.98 $ (116698 центов)."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-43",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7895761"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 3.797,
+   "model_calls": 3,
+   "input_tokens": 8361,
+   "output_tokens": 523,
+   "cached_tokens": 4608,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000943098,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2768,
+     "output_tokens": 101,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000109884,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.25
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3153,
+     "output_tokens": 131,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000130434,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.75
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2440,
+     "output_tokens": 291,
+     "cached_tokens": 0,
+     "billed_usd": 0.00070278,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DigitalOcean",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.797
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "lookup_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W7895761",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "lookup_order",
+      "kind": "reply",
+      "order_ids": [
+       "#W7895761"
+      ]
+     }
+    ],
+    "message": "Заказ #W7895761 (статус: доставлен). Состав заказа:\n1. Tablet — экран 8-inch, память 64GB, цвет black — 962,34 $, 1 шт.\n2. Action Camera — 4K, без водозащиты, цвет black — 522,86 $, 1 шт.\n3. Mechanical Keyboard — переключатели tactile, без подсветки, размер 60% — 254,56 $, 1 шт.\n4. Vacuum Cleaner — тип canister, bagged, беспроводной — 655,59 $, 1 шт.\n5. Smart Thermostat — совместимость Apple HomeKit, цвет black — 262,47 $, 1 шт.\nИтого оплачено: 2 657,82 $."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-19",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W2890441"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W1267569"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 9.188,
+   "model_calls": 5,
+   "input_tokens": 14991,
+   "output_tokens": 1381,
+   "cached_tokens": 12032,
+   "calls_without_usage": 0,
+   "cost_usd": 0.001211288,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2762,
+     "output_tokens": 93,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000107304,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.094
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2823,
+     "output_tokens": 55,
+     "cached_tokens": 2304,
+     "billed_usd": 9.7734e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.688
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3156,
+     "output_tokens": 45,
+     "cached_tokens": 2560,
+     "billed_usd": 0.00010434,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.515
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3545,
+     "output_tokens": 164,
+     "cached_tokens": 2816,
+     "billed_usd": 0.000151326,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.328
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2705,
+     "output_tokens": 1024,
+     "cached_tokens": 2048,
+     "billed_usd": 0.000750584,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 5.563
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "cancel_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W1267569",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "cancel_order",
+      "kind": "request",
+      "order_ids": [
+       "#W1267569"
+      ]
+     }
+    ],
+    "message": "Черновик заявки на отмену заказа #W1267569. Чтобы оформить отмену, укажите, пожалуйста, причину отмены."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-30",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9319364"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9373487"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W2692684"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5481803"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7449508"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 9.0,
+   "model_calls": 8,
+   "input_tokens": 25070,
+   "output_tokens": 1095,
+   "cached_tokens": 23040,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0011289149999999999,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2770,
+     "output_tokens": 60,
+     "cached_tokens": 2688,
+     "billed_usd": 6.3654e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Cohere",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.719
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2849,
+     "output_tokens": 129,
+     "cached_tokens": 2688,
+     "billed_usd": 0.000124599,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Cohere",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.953
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3007,
+     "output_tokens": 45,
+     "cached_tokens": 2816,
+     "billed_usd": 7.5393e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Cohere",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.0
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3162,
+     "output_tokens": 45,
+     "cached_tokens": 2944,
+     "billed_usd": 8.1042e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Cohere",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.719
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3315,
+     "output_tokens": 45,
+     "cached_tokens": 3200,
+     "billed_usd": 6.1725e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Cohere",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.718
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3526,
+     "output_tokens": 45,
+     "cached_tokens": 3328,
+     "billed_usd": 7.8294e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Cohere",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.688
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3736,
+     "output_tokens": 252,
+     "cached_tokens": 3456,
+     "billed_usd": 0.000231288,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Cohere",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.312
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2705,
+     "output_tokens": 474,
+     "cached_tokens": 1920,
+     "billed_usd": 0.00041292,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.891
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "cancel_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W9373487",
+        "item_id": null,
+        "quantity": null
+       },
+       {
+        "order_id": "#W5481803",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "cancel_order",
+      "kind": "request",
+      "order_ids": [
+       "#W9373487",
+       "#W5481803"
+      ]
+     }
+    ],
+    "message": "Черновик заявки на отмену заказов #W9373487 и #W5481803. Чтобы оформить отмену, укажите, пожалуйста, причину отмены для каждого из этих заказов: «больше не нужен» или «оформлен по ошибке»."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-41",
+   "repeat": 1,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 1,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.625,
+   "model_calls": 2,
+   "input_tokens": 6249,
+   "output_tokens": 147,
+   "cached_tokens": 6144,
+   "calls_without_usage": 0,
+   "cost_usd": 0.00015583199999999998,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3094,
+     "output_tokens": 60,
+     "cached_tokens": 3072,
+     "billed_usd": 6.5616e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.781
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3155,
+     "output_tokens": 87,
+     "cached_tokens": 3072,
+     "billed_usd": 9.0216e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 2,
+     "has_text": false,
+     "seconds": 0.844
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-54",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W2586676"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5400801"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W4597054"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W4836353"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7773202"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7342738"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 12.219,
+   "model_calls": 9,
+   "input_tokens": 31841,
+   "output_tokens": 1390,
+   "cached_tokens": 29824,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0011372522,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2780,
+     "output_tokens": 47,
+     "cached_tokens": 2688,
+     "billed_usd": 4.39096e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DeepInfra",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.953
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2865,
+     "output_tokens": 216,
+     "cached_tokens": 2688,
+     "billed_usd": 0.0001267896,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DeepInfra",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.0
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3134,
+     "output_tokens": 58,
+     "cached_tokens": 2816,
+     "billed_usd": 8.07072e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DeepInfra",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.062
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3414,
+     "output_tokens": 45,
+     "cached_tokens": 3072,
+     "billed_usd": 7.96824e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DeepInfra",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.891
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3747,
+     "output_tokens": 69,
+     "cached_tokens": 3456,
+     "billed_usd": 8.42352e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DeepInfra",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.141
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3967,
+     "output_tokens": 45,
+     "cached_tokens": 3712,
+     "billed_usd": 7.01904e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DeepInfra",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.89
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 4121,
+     "output_tokens": 45,
+     "cached_tokens": 3968,
+     "billed_usd": 5.69856e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DeepInfra",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.953
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 4458,
+     "output_tokens": 247,
+     "cached_tokens": 4096,
+     "billed_usd": 0.0001716232,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DeepInfra",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.704
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3355,
+     "output_tokens": 618,
+     "cached_tokens": 3328,
+     "billed_usd": 0.000423129,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Cohere",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.625
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "cancel_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W4836353",
+        "item_id": null,
+        "quantity": null
+       },
+       {
+        "order_id": "#W7342738",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "cancel_order",
+      "kind": "request",
+      "order_ids": [
+       "#W4836353",
+       "#W7342738"
+      ]
+     }
+    ],
+    "message": "Черновик заявки на отмену заказов #W4836353 и #W7342738. Оба заказа сейчас в статусе «pending», поэтому их можно отменить. Чтобы оформить отмену, укажите, пожалуйста, причину отмены для каждого заказа: «больше не нужен» или «заказан по ошибке»."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-89",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W4680753"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W1630030"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 4.126,
+   "model_calls": 5,
+   "input_tokens": 14372,
+   "output_tokens": 663,
+   "cached_tokens": 10496,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000958106,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2768,
+     "output_tokens": 81,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000103884,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.656
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2829,
+     "output_tokens": 54,
+     "cached_tokens": 2560,
+     "billed_usd": 9.723e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.594
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3100,
+     "output_tokens": 45,
+     "cached_tokens": 2816,
+     "billed_usd": 0.000102276,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.438
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3255,
+     "output_tokens": 132,
+     "cached_tokens": 2816,
+     "billed_usd": 0.000133026,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.0
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2420,
+     "output_tokens": 351,
+     "cached_tokens": 0,
+     "billed_usd": 0.00052169,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "CoreWeave",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.438
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W1630030",
+        "item_id": "4458619711",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "request",
+      "order_ids": [
+       "#W1630030"
+      ]
+     }
+    ],
+    "message": "Черновик заявки на возврат по заказу #W1630030: электрический чайник (Electric Kettle, 2L, нержавеющая сталь, белый), 1 шт.\n\nЧтобы оформить возврат, уточните, пожалуйста, способ получения денег за возврат: на исходный способ оплаты или на существующую подарочную карту."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-80",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7209932"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W1762492"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 4.422,
+   "model_calls": 5,
+   "input_tokens": 14564,
+   "output_tokens": 681,
+   "cached_tokens": 9728,
+   "calls_without_usage": 0,
+   "cost_usd": 0.001275922,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2768,
+     "output_tokens": 100,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000109584,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.0
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2829,
+     "output_tokens": 54,
+     "cached_tokens": 2304,
+     "billed_usd": 9.7614e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.578
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3052,
+     "output_tokens": 45,
+     "cached_tokens": 2560,
+     "billed_usd": 0.00010122,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.484
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3375,
+     "output_tokens": 156,
+     "cached_tokens": 2560,
+     "billed_usd": 0.00014421,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.86
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2540,
+     "output_tokens": 326,
+     "cached_tokens": 0,
+     "billed_usd": 0.000823294,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Crusoe",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.5
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W1762492",
+        "item_id": "2407258246",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "request",
+      "order_ids": [
+       "#W1762492"
+      ]
+     }
+    ],
+    "message": "Черновик заявки на возврат по заказу #W1762492: наручные часы (Wristwatch, item 2407258246), 1 шт. Остальные товары заказа возвращать не нужно. Пожалуйста, укажите способ возврата денег: на исходный способ оплаты или на существующую подарочную карту."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-25",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W3792453"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7181492"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5565470"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W2575533"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 8.234,
+   "model_calls": 7,
+   "input_tokens": 22849,
+   "output_tokens": 1221,
+   "cached_tokens": 19584,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0012208085999999999,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2776,
+     "output_tokens": 135,
+     "cached_tokens": 2560,
+     "billed_usd": 9.6864e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.375
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2849,
+     "output_tokens": 128,
+     "cached_tokens": 2560,
+     "billed_usd": 0.000102264,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.89
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3004,
+     "output_tokens": 45,
+     "cached_tokens": 2816,
+     "billed_usd": 5.09184e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.5
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3398,
+     "output_tokens": 71,
+     "cached_tokens": 2816,
+     "billed_usd": 0.0001106784,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.766
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3667,
+     "output_tokens": 45,
+     "cached_tokens": 3328,
+     "billed_usd": 7.02672e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.578
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 4066,
+     "output_tokens": 202,
+     "cached_tokens": 3584,
+     "billed_usd": 0.0001634016,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.125
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 29.531,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3089,
+     "output_tokens": 595,
+     "cached_tokens": 1920,
+     "billed_usd": 0.000626415,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Cohere",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 3.0
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W7181492",
+        "item_id": "3020722515",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "request",
+      "order_ids": [
+       "#W7181492"
+      ]
+     }
+    ],
+    "message": "Черновик заявки на возврат по заказу #W7181492: кофеварка (Coffee Maker, item 3020722515), 1 шт. Подтвердите, пожалуйста, что возвращаете именно этот товар, и укажите способ возврата денег — на исходный способ оплаты или на существующую подарочную карту."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-106",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7619352"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W3388163"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W2297866"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 5.484,
+   "model_calls": 6,
+   "input_tokens": 19077,
+   "output_tokens": 967,
+   "cached_tokens": 15616,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000838986,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2771,
+     "output_tokens": 57,
+     "cached_tokens": 2304,
+     "billed_usd": 9.6774e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.562
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2838,
+     "output_tokens": 55,
+     "cached_tokens": 2560,
+     "billed_usd": 9.78e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.641
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3180,
+     "output_tokens": 68,
+     "cached_tokens": 2816,
+     "billed_usd": 0.000111576,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.515
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 29.422,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3582,
+     "output_tokens": 45,
+     "cached_tokens": 3072,
+     "billed_usd": 0.000116352,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.687
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.172,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3806,
+     "output_tokens": 208,
+     "cached_tokens": 3328,
+     "billed_usd": 0.000171588,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.11
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2900,
+     "output_tokens": 534,
+     "cached_tokens": 1536,
+     "billed_usd": 0.000244896,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.953
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W3388163",
+        "item_id": "5565631513",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "request",
+      "order_ids": [
+       "#W3388163"
+      ]
+     }
+    ],
+    "message": "Черновик заявки на возврат по заказу #W3388163: беспроводные наушники (товар 5565631513), 1 шт. Укажите, пожалуйста, способ возврата денег — на исходный способ оплаты или на существующую подарочную карту."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-16",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5199551"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W8665881"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9389413"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 15.75,
+   "model_calls": 6,
+   "input_tokens": 19582,
+   "output_tokens": 2748,
+   "cached_tokens": 16512,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0016609648,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2792,
+     "output_tokens": 34,
+     "cached_tokens": 2560,
+     "billed_usd": 5.0304e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.344
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2859,
+     "output_tokens": 159,
+     "cached_tokens": 2560,
+     "billed_usd": 0.000118344,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.891
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3237,
+     "output_tokens": 45,
+     "cached_tokens": 2816,
+     "billed_usd": 7.88784e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.813
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3624,
+     "output_tokens": 45,
+     "cached_tokens": 3072,
+     "billed_usd": 9.52128e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.672
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3957,
+     "output_tokens": 908,
+     "cached_tokens": 3584,
+     "billed_usd": 0.0004892016,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 3.796
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3113,
+     "output_tokens": 1557,
+     "cached_tokens": 1920,
+     "billed_usd": 0.000829024,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DeepInfra",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 8.219
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "cancel_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W5199551",
+        "item_id": null,
+        "quantity": null
+       },
+       {
+        "order_id": "#W8665881",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     },
+     {
+      "intent": "return_item",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W9389413",
+        "item_id": "2554056026",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "cancel_order",
+      "kind": "request",
+      "order_ids": [
+       "#W5199551",
+       "#W8665881"
+      ]
+     },
+     {
+      "intent": "return_item",
+      "kind": "request",
+      "order_ids": [
+       "#W9389413"
+      ]
+     }
+    ],
+    "message": "Черновик для покупателя.\n\n1) Отмена заказов #W5199551 и #W8665881. Чтобы оформить отмену, подтвердите причину: «больше не нужно» или «заказано по ошибке».\n\n2) Возврат из заказа #W9389413: к возврату — часы (Smart Watch), стоимость 367,38 $ (36738 центов). Укажите, пожалуйста, способ возврата денег: на исходный способ оплаты или на существующую подарочную карту.\n\nСумма возврата за часы составит 367,38 $."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-66",
+   "repeat": 1,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 1,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.562,
+   "model_calls": 2,
+   "input_tokens": 5615,
+   "output_tokens": 164,
+   "cached_tokens": 5120,
+   "calls_without_usage": 0,
+   "cost_usd": 0.00015040800000000001,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2777,
+     "output_tokens": 78,
+     "cached_tokens": 2560,
+     "billed_usd": 6.9624e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.859
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2838,
+     "output_tokens": 86,
+     "cached_tokens": 2560,
+     "billed_usd": 8.0784e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 2,
+     "has_text": false,
+     "seconds": 0.703
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-59",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W2702727"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5690487"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W8268610"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 7.016,
+   "model_calls": 6,
+   "input_tokens": 19552,
+   "output_tokens": 1181,
+   "cached_tokens": 17792,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0009407079999999998,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3101,
+     "output_tokens": 100,
+     "cached_tokens": 2944,
+     "billed_usd": 0.000106392,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.891
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3168,
+     "output_tokens": 128,
+     "cached_tokens": 3072,
+     "billed_usd": 0.000118016,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.094
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3377,
+     "output_tokens": 45,
+     "cached_tokens": 3072,
+     "billed_usd": 8.9976e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.687
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3589,
+     "output_tokens": 45,
+     "cached_tokens": 3072,
+     "billed_usd": 0.000115416,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.734
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3741,
+     "output_tokens": 300,
+     "cached_tokens": 3328,
+     "billed_usd": 0.000268184,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.672
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2576,
+     "output_tokens": 563,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000242724,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.938
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W5690487",
+        "item_id": "3358616356",
+        "quantity": 1
+       }
+      ]
+     },
+     {
+      "intent": "cancel_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W2702727",
+        "item_id": null,
+        "quantity": null
+       },
+       {
+        "order_id": "#W8268610",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "request",
+      "order_ids": [
+       "#W5690487"
+      ]
+     },
+     {
+      "intent": "cancel_order",
+      "kind": "request",
+      "order_ids": [
+       "#W2702727",
+       "#W8268610"
+      ]
+     }
+    ],
+    "message": "Черновик заявок:\n\n1) Возврат товара по заказу #W5690487 (велосипедный шлем, позиция 3358616356, 1 шт.). Чтобы оформить возврат, укажите, пожалуйста, способ получения возврата денег: на исходный способ оплаты или на существующую подарочную карту.\n\n2) Отмена заказов #W2702727 и #W8268610. Для отмены укажите, пожалуйста, причину: «товар больше не нужен» или «заказан по ошибке»."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-46",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W1436802"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5282037"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9502127"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 10.281,
+   "model_calls": 6,
+   "input_tokens": 18290,
+   "output_tokens": 1427,
+   "cached_tokens": 12544,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0013200540000000002,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2783,
+     "output_tokens": 81,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000104334,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.594
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2850,
+     "output_tokens": 54,
+     "cached_tokens": 2304,
+     "billed_usd": 9.8244e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.609
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3006,
+     "output_tokens": 45,
+     "cached_tokens": 2560,
+     "billed_usd": 9.984e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.5
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3215,
+     "output_tokens": 45,
+     "cached_tokens": 2560,
+     "billed_usd": 0.00010611,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.484
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3627,
+     "output_tokens": 595,
+     "cached_tokens": 2816,
+     "billed_usd": 0.000283086,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 4.969
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2809,
+     "output_tokens": 607,
+     "cached_tokens": 0,
+     "billed_usd": 0.00062844,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 3.109
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "cancel_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W1436802",
+        "item_id": null,
+        "quantity": null
+       },
+       {
+        "order_id": "#W5282037",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     },
+     {
+      "intent": "return_item",
+      "outcome": "ambiguous",
+      "matches": [
+       {
+        "order_id": "#W9502127",
+        "item_id": "2872451762",
+        "quantity": 1
+       },
+       {
+        "order_id": "#W9502127",
+        "item_id": "6259501109",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "cancel_order",
+      "kind": "request",
+      "order_ids": [
+       "#W1436802",
+       "#W5282037"
+      ]
+     },
+     {
+      "intent": "return_item",
+      "kind": "clarify",
+      "order_ids": [
+       "#W9502127"
+      ]
+     }
+    ],
+    "message": "Черновик заявки.\n\nОтмена заказов: #W1436802 и #W5282037. Чтобы оформить отмену, уточните, пожалуйста, причину — «товар больше не нужен» или «заказ оформлен по ошибке».\n\nВозврат по заказу #W9502127: в нём два пылесоса — 2872451762 (canister, bagged, pet hair removal) и 6259501109 (robotic, bagged, pet hair removal). Уточните, пожалуйста, какой именно из них вы хотите вернуть, и укажите способ возврата денег (на исходный способ оплаты или на существующую подарочную карту)."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-72",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5270061"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7032009"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W1519594"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5782623"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 8.25,
+   "model_calls": 7,
+   "input_tokens": 22352,
+   "output_tokens": 1229,
+   "cached_tokens": 16128,
+   "calls_without_usage": 0,
+   "cost_usd": 0.001920618,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2779,
+     "output_tokens": 34,
+     "cached_tokens": 2304,
+     "billed_usd": 9.0114e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.516
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2852,
+     "output_tokens": 128,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000120504,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.765
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3132,
+     "output_tokens": 45,
+     "cached_tokens": 2560,
+     "billed_usd": 0.00010362,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.704
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3349,
+     "output_tokens": 45,
+     "cached_tokens": 2816,
+     "billed_usd": 0.000109746,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.687
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3566,
+     "output_tokens": 45,
+     "cached_tokens": 3072,
+     "billed_usd": 0.000115872,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.578
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3784,
+     "output_tokens": 362,
+     "cached_tokens": 3072,
+     "billed_usd": 0.000217512,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.735
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2890,
+     "output_tokens": 570,
+     "cached_tokens": 0,
+     "billed_usd": 0.00116325,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Fireworks",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 3.265
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "cancel_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W5270061",
+        "item_id": null,
+        "quantity": null
+       },
+       {
+        "order_id": "#W7032009",
+        "item_id": null,
+        "quantity": null
+       },
+       {
+        "order_id": "#W5782623",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     },
+     {
+      "intent": "return_item",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W1519594",
+        "item_id": "9472539378",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "cancel_order",
+      "kind": "request",
+      "order_ids": [
+       "#W5270061",
+       "#W7032009",
+       "#W5782623"
+      ]
+     },
+     {
+      "intent": "return_item",
+      "kind": "request",
+      "order_ids": [
+       "#W1519594"
+      ]
+     }
+    ],
+    "message": "Черновик заявки:\n\n1) Отмена заказов (статус «pending»): #W5270061, #W7032009, #W5782623.\nЧтобы оформить отмену, укажите, пожалуйста, причину отмены для каждого заказа — «больше не нужен» или «заказан по ошибке». Другие причины не принимаются.\n\n2) Возврат из доставленного заказа #W1519594: электрический чайник (item_id 9472539378, 1 шт.).\nУкажите, пожалуйста, способ возврата денег: на исходный способ оплаты или на существующую подарочную карту.\n\nПодтвердите, пожалуйста, эти данные, чтобы я мог оформить заявки."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-35",
+   "repeat": 1,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 1,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 2.313,
+   "model_calls": 2,
+   "input_tokens": 5621,
+   "output_tokens": 151,
+   "cached_tokens": 5120,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000144888,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2780,
+     "output_tokens": 64,
+     "cached_tokens": 2560,
+     "billed_usd": 6.3264e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.047
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2841,
+     "output_tokens": 87,
+     "cached_tokens": 2560,
+     "billed_usd": 8.1624e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 2,
+     "has_text": false,
+     "seconds": 1.266
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-82",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W3069600"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W2598834"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W8171054"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9571698"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 7.75,
+   "model_calls": 7,
+   "input_tokens": 22452,
+   "output_tokens": 1021,
+   "cached_tokens": 17408,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0014153692,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2768,
+     "output_tokens": 60,
+     "cached_tokens": 2560,
+     "billed_usd": 5.9904e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.766
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2841,
+     "output_tokens": 128,
+     "cached_tokens": 2560,
+     "billed_usd": 0.000101304,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.812
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3170,
+     "output_tokens": 65,
+     "cached_tokens": 2816,
+     "billed_usd": 8.04384e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.782
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3326,
+     "output_tokens": 45,
+     "cached_tokens": 3072,
+     "billed_usd": 5.94528e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.734
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3545,
+     "output_tokens": 45,
+     "cached_tokens": 3072,
+     "billed_usd": 8.57328e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.672
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3874,
+     "output_tokens": 247,
+     "cached_tokens": 3328,
+     "billed_usd": 0.0001920672,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.516
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2928,
+     "output_tokens": 431,
+     "cached_tokens": 0,
+     "billed_usd": 0.00083647,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Wafer",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.453
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "ambiguous",
+      "matches": [
+       {
+        "order_id": "#W3069600",
+        "item_id": "8551474201",
+        "quantity": 1
+       },
+       {
+        "order_id": "#W9571698",
+        "item_id": "6065192424",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "clarify",
+      "order_ids": [
+       "#W3069600",
+       "#W9571698"
+      ]
+     }
+    ],
+    "message": "Уточните, пожалуйста, из какого заказа вы хотите вернуть планшет — в ваших заказах есть два подходящих варианта:\n\n1. Заказ #W3069600 — планшет (Tablet, 8-inch, 64GB, silver).\n2. Заказ #W9571698 — планшет (Tablet, 8-inch, 128GB, gold).\n\nТакже укажите, пожалуйста, способ возврата денег (на исходный способ оплаты или на существующую подарочную карту)."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-44",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W4316152"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9311069"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9300146"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W3220203"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W3470184"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 12.0,
+   "model_calls": 8,
+   "input_tokens": 26474,
+   "output_tokens": 1810,
+   "cached_tokens": 22912,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0014062107999999998,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2770,
+     "output_tokens": 67,
+     "cached_tokens": 2560,
+     "billed_usd": 6.3504e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.469
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2849,
+     "output_tokens": 128,
+     "cached_tokens": 2560,
+     "billed_usd": 0.000102264,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.859
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3007,
+     "output_tokens": 52,
+     "cached_tokens": 2816,
+     "billed_usd": 5.46384e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.563
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3400,
+     "output_tokens": 45,
+     "cached_tokens": 2816,
+     "billed_usd": 9.84384e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.765
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3552,
+     "output_tokens": 45,
+     "cached_tokens": 3328,
+     "billed_usd": 5.64672e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.657
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3706,
+     "output_tokens": 45,
+     "cached_tokens": 3328,
+     "billed_usd": 7.49472e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.984
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 4106,
+     "output_tokens": 1027,
+     "cached_tokens": 3584,
+     "billed_usd": 0.0005642016,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 5.203
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3084,
+     "output_tokens": 401,
+     "cached_tokens": 1920,
+     "billed_usd": 0.00039175,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "CoreWeave",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.5
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "ambiguous",
+      "matches": [
+       {
+        "order_id": "#W4316152",
+        "item_id": "7292993796",
+        "quantity": 2
+       },
+       {
+        "order_id": "#W9311069",
+        "item_id": "4238115171",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "clarify",
+      "order_ids": [
+       "#W4316152",
+       "#W9311069"
+      ]
+     }
+    ],
+    "message": "Уточните, пожалуйста, из какого заказа вы хотите вернуть чайник для заваривания чая — в найденных заказах есть два подходящих варианта:\n\n1. Заказ #W4316152 — чайник для заваривания чая (стекло, 2 литра, для индукции), количество 2.\n2. Заказ #W9311069 — чайник для заваривания чая (нержавеющая сталь, 2 литра, для газа), количество 1.\n\nНапишите, пожалуйста, какой именно заказ (и позицию) вы хотите вернуть, а также укажите способ возврата денег: на исходный способ оплаты или на существующую подарочную карту."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-93",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W3826449"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W2905754"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W4073673"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 7.375,
+   "model_calls": 6,
+   "input_tokens": 19609,
+   "output_tokens": 977,
+   "cached_tokens": 16512,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0009432908,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2769,
+     "output_tokens": 80,
+     "cached_tokens": 2560,
+     "billed_usd": 6.9624e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.406
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2836,
+     "output_tokens": 53,
+     "cached_tokens": 2560,
+     "billed_usd": 6.4704e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.704
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3234,
+     "output_tokens": 45,
+     "cached_tokens": 2816,
+     "billed_usd": 7.85184e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.75
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3646,
+     "output_tokens": 45,
+     "cached_tokens": 3072,
+     "billed_usd": 9.78528e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.75
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 4002,
+     "output_tokens": 283,
+     "cached_tokens": 3584,
+     "billed_usd": 0.0001946016,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.86
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3122,
+     "output_tokens": 471,
+     "cached_tokens": 1920,
+     "billed_usd": 0.00043799,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "CoreWeave",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.89
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "ambiguous",
+      "matches": [
+       {
+        "order_id": "#W2905754",
+        "item_id": "3478699712",
+        "quantity": 1
+       },
+       {
+        "order_id": "#W4073673",
+        "item_id": "2216662955",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "clarify",
+      "order_ids": [
+       "#W2905754",
+       "#W4073673"
+      ]
+     }
+    ],
+    "message": "Уточните, пожалуйста, какой именно ноутбук вы хотите вернуть: из заказа #W2905754 или из заказа #W4073673? Также укажите, пожалуйста, способ возврата денег (на исходный способ оплаты или на существующую подарочную карту)."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-11",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5490111"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7387996"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 8.642,
+   "model_calls": 5,
+   "input_tokens": 14534,
+   "output_tokens": 1453,
+   "cached_tokens": 12800,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000826878,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2770,
+     "output_tokens": 94,
+     "cached_tokens": 2688,
+     "billed_usd": 8.6094e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Cohere",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.844
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 20.156,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2831,
+     "output_tokens": 55,
+     "cached_tokens": 2688,
+     "billed_usd": 7.2249e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Cohere",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.813
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.062,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3161,
+     "output_tokens": 45,
+     "cached_tokens": 2816,
+     "billed_usd": 0.000105423,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Cohere",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.797
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.328,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3316,
+     "output_tokens": 159,
+     "cached_tokens": 3072,
+     "billed_usd": 0.000161736,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Cohere",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.313
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.031,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2456,
+     "output_tokens": 1100,
+     "cached_tokens": 1536,
+     "billed_usd": 0.000401376,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 4.875
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "cancel_order",
+      "outcome": "empty",
+      "matches": []
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "cancel_order",
+      "kind": "reply",
+      "order_ids": []
+     }
+    ],
+    "message": "По вашему запросу об отмене заказов: заказов, доступных для отмены, не найдено. Отменить можно только заказы в статусе «pending», а среди ваших заказов таких нет."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-96",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W6750959"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W3407479"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 5.609,
+   "model_calls": 5,
+   "input_tokens": 14554,
+   "output_tokens": 1082,
+   "cached_tokens": 11648,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0011206410000000001,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 19.75,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2771,
+     "output_tokens": 90,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000106674,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.891
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.094,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2832,
+     "output_tokens": 54,
+     "cached_tokens": 2304,
+     "billed_usd": 9.7704e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.562
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.375,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3048,
+     "output_tokens": 45,
+     "cached_tokens": 2560,
+     "billed_usd": 0.0001011,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.562
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.297,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3382,
+     "output_tokens": 216,
+     "cached_tokens": 2560,
+     "billed_usd": 0.00016242,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.734
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2521,
+     "output_tokens": 677,
+     "cached_tokens": 1920,
+     "billed_usd": 0.000652743,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DigitalOcean",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.844
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "empty",
+      "matches": []
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "reply",
+      "order_ids": []
+     }
+    ],
+    "message": "По вашему запросу на возврат электронной книги не найдено ни одного доставленного заказа с этим товаром. Возврат возможен только для заказов со статусом «доставлен». Уточните, пожалуйста, номер заказа, по которому вы хотите оформить возврат."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-58",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5838674"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W4284542"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W2782744"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 9.328,
+   "model_calls": 6,
+   "input_tokens": 19010,
+   "output_tokens": 975,
+   "cached_tokens": 16896,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0012560672799999998,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2767,
+     "output_tokens": 71,
+     "cached_tokens": 2688,
+     "billed_usd": 7.82544e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DeepInfra",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.485
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2834,
+     "output_tokens": 109,
+     "cached_tokens": 2688,
+     "billed_usd": 0.0001162644,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DeepInfra",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.312
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3243,
+     "output_tokens": 64,
+     "cached_tokens": 2816,
+     "billed_usd": 0.0001477308,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DeepInfra",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.234
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3522,
+     "output_tokens": 45,
+     "cached_tokens": 3200,
+     "billed_usd": 0.00011613,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DeepInfra",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.891
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3788,
+     "output_tokens": 310,
+     "cached_tokens": 3456,
+     "billed_usd": 0.0002867928,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DeepInfra",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.375
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2856,
+     "output_tokens": 376,
+     "cached_tokens": 2048,
+     "billed_usd": 0.00051089488,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Crusoe",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.031
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "empty",
+      "matches": []
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "reply",
+      "order_ids": []
+     }
+    ],
+    "message": "Среди полученных покупок наручных часов не найдено, поэтому оформить возврат по этому запросу невозможно. Уточните, пожалуйста, какой именно товар вы хотите вернуть."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-0",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9711842"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 3.828,
+   "model_calls": 3,
+   "input_tokens": 8573,
+   "output_tokens": 426,
+   "cached_tokens": 8192,
+   "calls_without_usage": 0,
+   "cost_usd": 0.00036510599999999997,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3093,
+     "output_tokens": 73,
+     "cached_tokens": 3072,
+     "billed_usd": 7.3816e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.109
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3257,
+     "output_tokens": 147,
+     "cached_tokens": 3200,
+     "billed_usd": 0.00012652,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.344
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2223,
+     "output_tokens": 206,
+     "cached_tokens": 1920,
+     "billed_usd": 0.00016477,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "CoreWeave",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.359
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "lookup_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W9711842",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "lookup_order",
+      "kind": "reply",
+      "order_ids": [
+       "#W9711842"
+      ]
+     }
+    ],
+    "message": "Заказ #W9711842: статус — «cancelled» (отменён). В заказе: Sunglasses (опции: frame color — black, lens color — green, lens type — non-polarized, frame material — metal), 1 шт., цена за единицу 28148 центов."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-20",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W4967593"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 6.547,
+   "model_calls": 3,
+   "input_tokens": 8278,
+   "output_tokens": 635,
+   "cached_tokens": 7040,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000457112,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2775,
+     "output_tokens": 73,
+     "cached_tokens": 2560,
+     "billed_usd": 6.6984e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.953
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3108,
+     "output_tokens": 127,
+     "cached_tokens": 2560,
+     "billed_usd": 0.000132864,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.781
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2395,
+     "output_tokens": 435,
+     "cached_tokens": 1920,
+     "billed_usd": 0.000257264,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DeepInfra",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.813
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "lookup_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W4967593",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "lookup_order",
+      "kind": "reply",
+      "order_ids": [
+       "#W4967593"
+      ]
+     }
+    ],
+    "message": "Заказ #W4967593: статус — processed (обработан).\n\nСостав заказа:\n1. Office Chair — материал: кожа, цвет: синий, подлокотники: нет, высота спинки: стандартная — 471,82 (1 шт.)\n2. Electric Toothbrush — цвет: синий, режимы скорости: высокий, тип батареи: AA — 188,67 (1 шт.)\n3. Backpack — цвет: серый, размер: маленький, материал: нейлон, отделение: для ноутбука — 206,03 (1 шт.)\n4. Wristwatch — материал ремешка: кожа, цвет циферблата: белый — 1985,30 (1 шт.)\n\nИтого оплачено: 2851,82."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-37",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9348897"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 3.094,
+   "model_calls": 3,
+   "input_tokens": 8378,
+   "output_tokens": 396,
+   "cached_tokens": 7680,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000386587,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2752,
+     "output_tokens": 84,
+     "cached_tokens": 2688,
+     "billed_usd": 7.8496e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "InferenceNet",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.844
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3157,
+     "output_tokens": 154,
+     "cached_tokens": 3072,
+     "billed_usd": 0.000125731,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "InferenceNet",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.094
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2469,
+     "output_tokens": 158,
+     "cached_tokens": 1920,
+     "billed_usd": 0.00018236,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.156
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "lookup_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W9348897",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "lookup_order",
+      "kind": "reply",
+      "order_ids": [
+       "#W9348897"
+      ]
+     }
+    ],
+    "message": "По заказу #W9348897: сумма оплаты составила 1166,98 $ (116698 центов)."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-43",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7895761"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 3.703,
+   "model_calls": 3,
+   "input_tokens": 9003,
+   "output_tokens": 551,
+   "cached_tokens": 8320,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000361596,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3089,
+     "output_tokens": 84,
+     "cached_tokens": 3072,
+     "billed_usd": 8.0376e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.25
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3474,
+     "output_tokens": 120,
+     "cached_tokens": 3456,
+     "billed_usd": 0.000106608,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.969
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2440,
+     "output_tokens": 347,
+     "cached_tokens": 1792,
+     "billed_usd": 0.000174612,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.484
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "lookup_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W7895761",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "lookup_order",
+      "kind": "reply",
+      "order_ids": [
+       "#W7895761"
+      ]
+     }
+    ],
+    "message": "Заказ #W7895761 (статус: доставлен). Состав заказа:\n1. Tablet — экран 8-inch, память 64GB, цвет чёрный — 962,34 $ × 1\n2. Action Camera — разрешение 4K, влагозащита: нет, цвет чёрный — 522,86 $ × 1\n3. Mechanical Keyboard — тип переключателей: тактильные, подсветка: нет, размер 60% — 254,56 $ × 1\n4. Vacuum Cleaner — тип: канистровый, мешок/без мешка: с мешком, особенности: беспроводной — 655,59 $ × 1\n5. Smart Thermostat — совместимость: Apple HomeKit, цвет чёрный — 262,47 $ × 1\nИтого оплачено: 2 657,82 $."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-19",
+   "repeat": 2,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 1,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.797,
+   "model_calls": 2,
+   "input_tokens": 6227,
+   "output_tokens": 145,
+   "cached_tokens": 6144,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000151912,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3083,
+     "output_tokens": 57,
+     "cached_tokens": 3072,
+     "billed_usd": 6.2376e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.063
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3144,
+     "output_tokens": 88,
+     "cached_tokens": 3072,
+     "billed_usd": 8.9536e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 2,
+     "has_text": false,
+     "seconds": 0.734
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-30",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9319364"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9373487"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W2692684"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5481803"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7449508"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 7.062,
+   "model_calls": 8,
+   "input_tokens": 25077,
+   "output_tokens": 918,
+   "cached_tokens": 21760,
+   "calls_without_usage": 0,
+   "cost_usd": 0.00151376692,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2771,
+     "output_tokens": 59,
+     "cached_tokens": 2688,
+     "billed_usd": 8.299078e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Crusoe",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.641
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2850,
+     "output_tokens": 81,
+     "cached_tokens": 2688,
+     "billed_usd": 0.00011898708,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Crusoe",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.843
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3008,
+     "output_tokens": 45,
+     "cached_tokens": 2816,
+     "billed_usd": 9.445616e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Crusoe",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.625
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.422,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3163,
+     "output_tokens": 45,
+     "cached_tokens": 2944,
+     "billed_usd": 0.00010082614,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Crusoe",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.594
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.984,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3316,
+     "output_tokens": 45,
+     "cached_tokens": 3072,
+     "billed_usd": 0.00010677272,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Crusoe",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.563
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.219,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3527,
+     "output_tokens": 45,
+     "cached_tokens": 1408,
+     "billed_usd": 0.00049520718,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Crusoe",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.64
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.344,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3737,
+     "output_tokens": 145,
+     "cached_tokens": 3456,
+     "billed_usd": 0.00020416786,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Crusoe",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.922
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2705,
+     "output_tokens": 453,
+     "cached_tokens": 2688,
+     "billed_usd": 0.000310359,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Cohere",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.234
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "cancel_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W9373487",
+        "item_id": null,
+        "quantity": null
+       },
+       {
+        "order_id": "#W5481803",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "cancel_order",
+      "kind": "request",
+      "order_ids": [
+       "#W9373487",
+       "#W5481803"
+      ]
+     }
+    ],
+    "message": "Черновик заявки на отмену заказов #W9373487 и #W5481803.\n\nЧтобы оформить отмену, укажите, пожалуйста, причину отмены для каждого из этих заказов: «больше не нужен» или «заказан по ошибке»."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-41",
+   "repeat": 2,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 1,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.921,
+   "model_calls": 2,
+   "input_tokens": 5607,
+   "output_tokens": 147,
+   "cached_tokens": 5120,
+   "calls_without_usage": 0,
+   "cost_usd": 0.00014128800000000002,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.438,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2773,
+     "output_tokens": 60,
+     "cached_tokens": 2560,
+     "billed_usd": 6.0504e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.031
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.125,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2834,
+     "output_tokens": 87,
+     "cached_tokens": 2560,
+     "billed_usd": 8.0784e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 2,
+     "has_text": false,
+     "seconds": 0.89
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-54",
+   "repeat": 2,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 1,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 2.531,
+   "model_calls": 2,
+   "input_tokens": 6287,
+   "output_tokens": 294,
+   "cached_tokens": 6144,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000254472,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.219,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3101,
+     "output_tokens": 49,
+     "cached_tokens": 3072,
+     "billed_usd": 5.9416e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.078
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.141,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3186,
+     "output_tokens": 245,
+     "cached_tokens": 3072,
+     "billed_usd": 0.000195056,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 6,
+     "has_text": false,
+     "seconds": 1.453
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-89",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W4680753"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W1630030"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 8.25,
+   "model_calls": 5,
+   "input_tokens": 14372,
+   "output_tokens": 740,
+   "cached_tokens": 12928,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0004938464000000001,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2768,
+     "output_tokens": 69,
+     "cached_tokens": 2560,
+     "billed_usd": 6.4224e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.906
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2829,
+     "output_tokens": 53,
+     "cached_tokens": 2560,
+     "billed_usd": 6.3864e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.672
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3100,
+     "output_tokens": 45,
+     "cached_tokens": 2816,
+     "billed_usd": 6.24384e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.125
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3255,
+     "output_tokens": 132,
+     "cached_tokens": 3072,
+     "billed_usd": 9.26928e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.031
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2420,
+     "output_tokens": 441,
+     "cached_tokens": 1920,
+     "billed_usd": 0.0002106272,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DeepInfra",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 4.516
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W1630030",
+        "item_id": "4458619711",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "request",
+      "order_ids": [
+       "#W1630030"
+      ]
+     }
+    ],
+    "message": "Черновик заявки на возврат по заказу #W1630030: покупатель хочет вернуть электрический чайник (Electric Kettle, 2L, stainless steel, white). Укажите, пожалуйста, способ возврата денег: на исходный способ оплаты или на существующую подарочную карту."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-80",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7209932"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W1762492"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 4.86,
+   "model_calls": 5,
+   "input_tokens": 14564,
+   "output_tokens": 661,
+   "cached_tokens": 11520,
+   "calls_without_usage": 0,
+   "cost_usd": 0.00061794,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2768,
+     "output_tokens": 61,
+     "cached_tokens": 2304,
+     "billed_usd": 9.7884e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.375
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2829,
+     "output_tokens": 54,
+     "cached_tokens": 2304,
+     "billed_usd": 9.7614e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.594
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.687,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3052,
+     "output_tokens": 45,
+     "cached_tokens": 2560,
+     "billed_usd": 0.00010122,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.438
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.266,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3375,
+     "output_tokens": 152,
+     "cached_tokens": 2560,
+     "billed_usd": 0.00014301,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.859
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2540,
+     "output_tokens": 349,
+     "cached_tokens": 1792,
+     "billed_usd": 0.000178212,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.594
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W1762492",
+        "item_id": "2407258246",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "request",
+      "order_ids": [
+       "#W1762492"
+      ]
+     }
+    ],
+    "message": "Черновик заявки на возврат по заказу #W1762492: покупатель хочет вернуть наручные часы (Wristwatch, item_id 2407258246, 1 шт.), остальные товары заказа оставляет. Для оформления возврата нужно указать способ получения возврата денег: на исходный способ оплаты или на существующую подарочную карту. Пожалуйста, уточните способ возврата средств."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-25",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W3792453"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7181492"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5565470"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W2575533"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 10.609,
+   "model_calls": 7,
+   "input_tokens": 22849,
+   "output_tokens": 1872,
+   "cached_tokens": 18944,
+   "calls_without_usage": 0,
+   "cost_usd": 0.001218654,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2776,
+     "output_tokens": 68,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000100224,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.843
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.079,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2849,
+     "output_tokens": 59,
+     "cached_tokens": 2304,
+     "billed_usd": 9.9714e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.546
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 21.094,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3004,
+     "output_tokens": 45,
+     "cached_tokens": 2560,
+     "billed_usd": 9.978e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.563
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.312,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3398,
+     "output_tokens": 71,
+     "cached_tokens": 2560,
+     "billed_usd": 0.0001194,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.5
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.625,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3667,
+     "output_tokens": 45,
+     "cached_tokens": 3072,
+     "billed_usd": 0.000118902,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.016
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.328,
+     "ok": true,
+     "error": null,
+     "input_tokens": 4066,
+     "output_tokens": 794,
+     "cached_tokens": 3328,
+     "billed_usd": 0.000355188,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 3.25
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.781,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3089,
+     "output_tokens": 790,
+     "cached_tokens": 2816,
+     "billed_usd": 0.000325446,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.891
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W7181492",
+        "item_id": "3020722515",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "request",
+      "order_ids": [
+       "#W7181492"
+      ]
+     }
+    ],
+    "message": "Черновик заявки на возврат по заказу #W7181492: кофеварка (товар 3020722515, чёрная, 1 чашка, french press, автоотключение), 1 шт. Чтобы оформить возврат, укажите, пожалуйста, способ получения денег — на исходный способ оплаты или на существующую подарочную карту."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-106",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7619352"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W3388163"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W2297866"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 6.547,
+   "model_calls": 6,
+   "input_tokens": 19077,
+   "output_tokens": 1106,
+   "cached_tokens": 14080,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0012404700000000002,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2771,
+     "output_tokens": 102,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000110274,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.718
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.344,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2838,
+     "output_tokens": 126,
+     "cached_tokens": 2560,
+     "billed_usd": 0.0001191,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.844
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 20.156,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3180,
+     "output_tokens": 68,
+     "cached_tokens": 2816,
+     "billed_usd": 0.000111576,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.813
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.187,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3582,
+     "output_tokens": 45,
+     "cached_tokens": 3072,
+     "billed_usd": 0.000116352,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.656
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.282,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3806,
+     "output_tokens": 229,
+     "cached_tokens": 3328,
+     "billed_usd": 0.000177888,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.953
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2900,
+     "output_tokens": 536,
+     "cached_tokens": 0,
+     "billed_usd": 0.00060528,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.547
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W3388163",
+        "item_id": "5565631513",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "request",
+      "order_ids": [
+       "#W3388163"
+      ]
+     }
+    ],
+    "message": "Черновик заявки на возврат по заказу #W3388163: беспроводные наушники (товар 5565631513), 1 шт. — это единственная позиция, которую вы уже получили и хотите вернуть.\n\nЧтобы оформить возврат, укажите, пожалуйста, способ возврата денег: на исходный способ оплаты или на существующую подарочную карту."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-16",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5199551"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W8665881"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9389413"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 11.781,
+   "model_calls": 6,
+   "input_tokens": 19652,
+   "output_tokens": 2643,
+   "cached_tokens": 15680,
+   "calls_without_usage": 0,
+   "cost_usd": 0.00196754,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2806,
+     "output_tokens": 34,
+     "cached_tokens": 1408,
+     "billed_usd": 0.000111564,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Wafer",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.687
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.094,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2873,
+     "output_tokens": 157,
+     "cached_tokens": 2752,
+     "billed_usd": 0.000130946,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Wafer",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.078
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3251,
+     "output_tokens": 45,
+     "cached_tokens": 2816,
+     "billed_usd": 9.4038e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Wafer",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.625
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3638,
+     "output_tokens": 45,
+     "cached_tokens": 3200,
+     "billed_usd": 0.0001011,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Wafer",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.703
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3971,
+     "output_tokens": 968,
+     "cached_tokens": 3584,
+     "billed_usd": 0.000548502,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Wafer",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 3.406
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3113,
+     "output_tokens": 1394,
+     "cached_tokens": 1920,
+     "billed_usd": 0.00098139,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "CoreWeave",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 4.266
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "cancel_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W5199551",
+        "item_id": null,
+        "quantity": null
+       },
+       {
+        "order_id": "#W8665881",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     },
+     {
+      "intent": "return_item",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W9389413",
+        "item_id": "2554056026",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "cancel_order",
+      "kind": "request",
+      "order_ids": [
+       "#W5199551",
+       "#W8665881"
+      ]
+     },
+     {
+      "intent": "return_item",
+      "kind": "request",
+      "order_ids": [
+       "#W9389413"
+      ]
+     }
+    ],
+    "message": "Черновик заявки.\n\n1) Отмена заказов (оба в статусе pending, ещё можно отменить):\n- #W5199551 — сумма к возврату $3131.10;\n- #W8665881 — сумма к возврату $4777.75.\nДля оформления отмены нужно указать причину по каждому заказу: «no longer needed» (больше не нужен) или «ordered by mistake» (заказан по ошибке). Другие причины не принимаются.\n\n2) Возврат по доставленному заказу #W9389413:\n- возвращается только часы — Smart Watch (item 2554056026), сумма возврата $367.38.\nНужно указать способ получения возврата: на исходный способ оплаты или на существующую подарочную карту.\n\nИтого к возврату по всем позициям: $8276.23.\n\nПодтвердите, пожалуйста, причину отмены для #W5199551 и #W8665881 и способ возврата денег для #W9389413."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-66",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W3361211"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W3586556"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 5.89,
+   "model_calls": 5,
+   "input_tokens": 14536,
+   "output_tokens": 979,
+   "cached_tokens": 12672,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000641159,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2752,
+     "output_tokens": 34,
+     "cached_tokens": 2688,
+     "billed_usd": 4.8496e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "InferenceNet",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.703
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2813,
+     "output_tokens": 52,
+     "cached_tokens": 2688,
+     "billed_usd": 6.5579e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "InferenceNet",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.859
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.219,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3147,
+     "output_tokens": 45,
+     "cached_tokens": 2688,
+     "billed_usd": 9.5781e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "InferenceNet",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.625
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3299,
+     "output_tokens": 185,
+     "cached_tokens": 3072,
+     "billed_usd": 0.000158957,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "InferenceNet",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.203
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.125,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2525,
+     "output_tokens": 663,
+     "cached_tokens": 1536,
+     "billed_usd": 0.000272346,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.5
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "cancel_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W3361211",
+        "item_id": null,
+        "quantity": null
+       },
+       {
+        "order_id": "#W3586556",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     },
+     {
+      "intent": "return_item",
+      "outcome": "empty",
+      "matches": []
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "cancel_order",
+      "kind": "request",
+      "order_ids": [
+       "#W3361211",
+       "#W3586556"
+      ]
+     },
+     {
+      "intent": "return_item",
+      "kind": "reply",
+      "order_ids": []
+     }
+    ],
+    "message": "По отмене: заказы #W3361211 и #W3586556 ещё в статусе «pending», их можно отменить. Подтвердите, пожалуйста, отмену этих заказов и укажите причину — «больше не нужно» или «заказано по ошибке» (другие причины не принимаются).\n\nПо возврату умных часов: доставленный заказ с умными часами не найден, поэтому оформить возврат по этому запросу нельзя. Уточните, пожалуйста, номер заказа, если он у вас есть."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-59",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W2702727"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5690487"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W8268610"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 7.328,
+   "model_calls": 6,
+   "input_tokens": 17947,
+   "output_tokens": 1199,
+   "cached_tokens": 14848,
+   "calls_without_usage": 0,
+   "cost_usd": 0.001058174,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2780,
+     "output_tokens": 38,
+     "cached_tokens": 2304,
+     "billed_usd": 9.1344e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.86
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2847,
+     "output_tokens": 158,
+     "cached_tokens": 2560,
+     "billed_usd": 0.00012897,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.828
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3056,
+     "output_tokens": 45,
+     "cached_tokens": 2560,
+     "billed_usd": 0.00010134,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.484
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3268,
+     "output_tokens": 45,
+     "cached_tokens": 2560,
+     "billed_usd": 0.0001077,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.859
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.266,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3420,
+     "output_tokens": 393,
+     "cached_tokens": 2816,
+     "billed_usd": 0.000216276,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.359
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2576,
+     "output_tokens": 520,
+     "cached_tokens": 2048,
+     "billed_usd": 0.000412544,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.938
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W5690487",
+        "item_id": "3358616356",
+        "quantity": 1
+       }
+      ]
+     },
+     {
+      "intent": "cancel_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W2702727",
+        "item_id": null,
+        "quantity": null
+       },
+       {
+        "order_id": "#W8268610",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "request",
+      "order_ids": [
+       "#W5690487"
+      ]
+     },
+     {
+      "intent": "cancel_order",
+      "kind": "request",
+      "order_ids": [
+       "#W2702727",
+       "#W8268610"
+      ]
+     }
+    ],
+    "message": "Возврат велосипедного шлема по заказу #W5690487. Укажите, пожалуйста, способ возврата денег: на исходный способ оплаты или на существующую подарочную карту.\n\nОтмена заказов #W2702727 и #W8268610. Укажите, пожалуйста, причину отмены для каждого заказа: «больше не нужен» или «заказан по ошибке»."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-46",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W1436802"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5282037"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9502127"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 10.437,
+   "model_calls": 6,
+   "input_tokens": 19895,
+   "output_tokens": 1450,
+   "cached_tokens": 18176,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0014882925,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3104,
+     "output_tokens": 68,
+     "cached_tokens": 2944,
+     "billed_usd": 8.6272e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.86
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3171,
+     "output_tokens": 159,
+     "cached_tokens": 3072,
+     "billed_usd": 0.000138216,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.047
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3327,
+     "output_tokens": 45,
+     "cached_tokens": 3072,
+     "billed_usd": 8.3976e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.64
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3536,
+     "output_tokens": 45,
+     "cached_tokens": 3328,
+     "billed_usd": 8.0384e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.625
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3948,
+     "output_tokens": 571,
+     "cached_tokens": 3840,
+     "billed_usd": 0.00040912,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 4.985
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2809,
+     "output_tokens": 562,
+     "cached_tokens": 1920,
+     "billed_usd": 0.0006903245,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Crusoe",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.265
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "cancel_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W1436802",
+        "item_id": null,
+        "quantity": null
+       },
+       {
+        "order_id": "#W5282037",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     },
+     {
+      "intent": "return_item",
+      "outcome": "ambiguous",
+      "matches": [
+       {
+        "order_id": "#W9502127",
+        "item_id": "2872451762",
+        "quantity": 1
+       },
+       {
+        "order_id": "#W9502127",
+        "item_id": "6259501109",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "cancel_order",
+      "kind": "request",
+      "order_ids": [
+       "#W1436802",
+       "#W5282037"
+      ]
+     },
+     {
+      "intent": "return_item",
+      "kind": "clarify",
+      "order_ids": [
+       "#W9502127"
+      ]
+     }
+    ],
+    "message": "По заказам #W1436802 и #W5282037: подтвердите, пожалуйста, отмену и укажите причину — «больше не нужно» или «заказано по ошибке».\n\nПо заказу #W9502127: в нём два пылесоса — уточните, какой именно вы хотите вернуть:\n1) пылесос (тип: канистровый, мешковой, для удаления шерсти животных);\n2) пылесос (тип: робот, мешковой, для удаления шерсти животных).\nТакже укажите способ возврата денег: на исходный способ оплаты или на существующую подарочную карту."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-72",
+   "repeat": 2,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 1,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 2.187,
+   "model_calls": 2,
+   "input_tokens": 5631,
+   "output_tokens": 188,
+   "cached_tokens": 5376,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0001372392,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2779,
+     "output_tokens": 34,
+     "cached_tokens": 2688,
+     "billed_usd": 3.83096e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DeepInfra",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.906
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2852,
+     "output_tokens": 154,
+     "cached_tokens": 2688,
+     "billed_usd": 9.89296e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DeepInfra",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 4,
+     "has_text": false,
+     "seconds": 1.281
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-35",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9672333"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W8528674"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 4.657,
+   "model_calls": 5,
+   "input_tokens": 15237,
+   "output_tokens": 937,
+   "cached_tokens": 13312,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0010730807199999999,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2780,
+     "output_tokens": 63,
+     "cached_tokens": 2688,
+     "billed_usd": 8.840008e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Crusoe",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.594
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2841,
+     "output_tokens": 51,
+     "cached_tokens": 2688,
+     "billed_usd": 9.080178e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Crusoe",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.563
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3253,
+     "output_tokens": 45,
+     "cached_tokens": 2816,
+     "billed_usd": 0.00014632266,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Crusoe",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.656
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3586,
+     "output_tokens": 263,
+     "cached_tokens": 3200,
+     "billed_usd": 0.0003284562,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Crusoe",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.141
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2777,
+     "output_tokens": 515,
+     "cached_tokens": 1920,
+     "billed_usd": 0.0004191,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "CoreWeave",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.703
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "ambiguous",
+      "matches": [
+       {
+        "order_id": "#W8528674",
+        "item_id": "4716977452",
+        "quantity": 1
+       },
+       {
+        "order_id": "#W8528674",
+        "item_id": "6704763132",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "clarify",
+      "order_ids": [
+       "#W8528674"
+      ]
+     }
+    ],
+    "message": "По заказу #W8528674 в нём есть две Bluetooth-колонки, и нужно уточнить, какую именно вы хотите вернуть:\n1) item_id 4716977452 — Bluetooth Speaker, цвет синий, время работы 10 часов, влагозащита: есть;\n2) item_id 6704763132 — Bluetooth Speaker, цвет синий, время работы 10 часов, влагозащита: нет.\n\nПожалуйста, укажите, какую из этих колонок вы хотите вернуть. Также сообщите, на какой способ возврата денег оформить возврат: на исходный способ оплаты или на существующую подарочную карту."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-82",
+   "repeat": 2,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 1,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.485,
+   "model_calls": 2,
+   "input_tokens": 5609,
+   "output_tokens": 225,
+   "cached_tokens": 2816,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0009985584,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2768,
+     "output_tokens": 70,
+     "cached_tokens": 0,
+     "billed_usd": 0.0009144,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Together",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.578
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2841,
+     "output_tokens": 155,
+     "cached_tokens": 2816,
+     "billed_usd": 8.41584e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 4,
+     "has_text": false,
+     "seconds": 0.907
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-44",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W4316152"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9311069"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9300146"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W3220203"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W3470184"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 8.671,
+   "model_calls": 8,
+   "input_tokens": 26474,
+   "output_tokens": 1760,
+   "cached_tokens": 21248,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0015915839999999998,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2770,
+     "output_tokens": 123,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000116544,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.75
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2849,
+     "output_tokens": 128,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000120414,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.672
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3007,
+     "output_tokens": 69,
+     "cached_tokens": 2560,
+     "billed_usd": 0.00010707,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.515
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3400,
+     "output_tokens": 45,
+     "cached_tokens": 2560,
+     "billed_usd": 0.00011166,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.5
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3552,
+     "output_tokens": 45,
+     "cached_tokens": 3072,
+     "billed_usd": 0.000115452,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.469
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.141,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3706,
+     "output_tokens": 45,
+     "cached_tokens": 3072,
+     "billed_usd": 0.000120072,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.437
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 2.016,
+     "ok": true,
+     "error": null,
+     "input_tokens": 4106,
+     "output_tokens": 798,
+     "cached_tokens": 3328,
+     "billed_usd": 0.000357588,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 3.078
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 19.484,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3084,
+     "output_tokens": 507,
+     "cached_tokens": 2048,
+     "billed_usd": 0.000542784,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Cohere",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.25
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "ambiguous",
+      "matches": [
+       {
+        "order_id": "#W4316152",
+        "item_id": "7292993796",
+        "quantity": 2
+       },
+       {
+        "order_id": "#W9311069",
+        "item_id": "4238115171",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "clarify",
+      "order_ids": [
+       "#W4316152",
+       "#W9311069"
+      ]
+     }
+    ],
+    "message": "Уточните, пожалуйста, из какого заказа вы хотите вернуть чайник для заваривания чая: #W4316152 или #W9311069? Также укажите, пожалуйста, способ возврата денег (на исходный способ оплаты или на существующую подарочную карту)."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-93",
+   "repeat": 2,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 1,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.75,
+   "model_calls": 2,
+   "input_tokens": 6247,
+   "output_tokens": 186,
+   "cached_tokens": 6144,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000180552,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3090,
+     "output_tokens": 65,
+     "cached_tokens": 3072,
+     "billed_usd": 6.8336e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.765
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3157,
+     "output_tokens": 121,
+     "cached_tokens": 3072,
+     "billed_usd": 0.000112216,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Reka",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 3,
+     "has_text": false,
+     "seconds": 0.985
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-11",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5490111"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7387996"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 5.656,
+   "model_calls": 5,
+   "input_tokens": 14538,
+   "output_tokens": 900,
+   "cached_tokens": 9984,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0010919140000000003,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2771,
+     "output_tokens": 92,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000107274,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.203
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.656,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2832,
+     "output_tokens": 55,
+     "cached_tokens": 2304,
+     "billed_usd": 9.8004e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.469
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.625,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3162,
+     "output_tokens": 45,
+     "cached_tokens": 2560,
+     "billed_usd": 0.00010452,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.672
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3317,
+     "output_tokens": 173,
+     "cached_tokens": 2816,
+     "billed_usd": 0.000147186,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.953
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2456,
+     "output_tokens": 535,
+     "cached_tokens": 0,
+     "billed_usd": 0.00063493,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "CoreWeave",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.359
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "cancel_order",
+      "outcome": "empty",
+      "matches": []
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "cancel_order",
+      "kind": "reply",
+      "order_ids": []
+     }
+    ],
+    "message": "Заказов, доступных для отмены, не найдено — отменять нечего. Оба ваших заказа (#W5490111 и #W7387996) уже доставлены, поэтому отменить их нельзя."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-96",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W6750959"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W3407479"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 6.079,
+   "model_calls": 5,
+   "input_tokens": 14550,
+   "output_tokens": 1076,
+   "cached_tokens": 12672,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000772149,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 18.062,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2770,
+     "output_tokens": 80,
+     "cached_tokens": 2688,
+     "billed_usd": 7.6854e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Cohere",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.86
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.015,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2831,
+     "output_tokens": 54,
+     "cached_tokens": 2688,
+     "billed_usd": 7.1589e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Cohere",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.641
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.5,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3047,
+     "output_tokens": 45,
+     "cached_tokens": 2816,
+     "billed_usd": 8.3193e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Cohere",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.797
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.14,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3381,
+     "output_tokens": 289,
+     "cached_tokens": 2944,
+     "billed_usd": 0.000284787,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Cohere",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.547
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 1.938,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2521,
+     "output_tokens": 608,
+     "cached_tokens": 1536,
+     "billed_usd": 0.000255726,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "Relace",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.218
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "empty",
+      "matches": []
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "reply",
+      "order_ids": []
+     }
+    ],
+    "message": "По вашему запросу на возврат доставленной электронной книги не удалось найти подходящий доставленный заказ. Пожалуйста, уточните номер заказа, по которому вы хотите оформить возврат."
+   }
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "example_id": "train-58",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5838674"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W4284542"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W2782744"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 15.109,
+   "model_calls": 6,
+   "input_tokens": 19010,
+   "output_tokens": 1335,
+   "cached_tokens": 17664,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0011140356000000002,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.75,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2767,
+     "output_tokens": 73,
+     "cached_tokens": 2688,
+     "billed_usd": 8.28282e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DigitalOcean",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.703
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.641,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2834,
+     "output_tokens": 53,
+     "cached_tokens": 2688,
+     "billed_usd": 8.02932e-05,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DigitalOcean",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.0
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3243,
+     "output_tokens": 56,
+     "cached_tokens": 2816,
+     "billed_usd": 0.0001379274,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DigitalOcean",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.828
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 2.203,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3522,
+     "output_tokens": 45,
+     "cached_tokens": 3200,
+     "billed_usd": 0.00011037,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DigitalOcean",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.406
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3788,
+     "output_tokens": 270,
+     "cached_tokens": 3456,
+     "billed_usd": 0.0002888184,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "DigitalOcean",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 6.61
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2856,
+     "output_tokens": 838,
+     "cached_tokens": 2816,
+     "billed_usd": 0.0004137984,
+     "route": "openrouter/deepseek/deepseek-v4.1-flash",
+     "provider": "River",
+     "response_model": "deepseek/deepseek-v4.1-flash",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 4.562
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "empty",
+      "matches": []
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "reply",
+      "order_ids": []
+     }
+    ],
+    "message": "Среди ваших полученных заказов наручных часов не найдено, поэтому оформить возврат по этому запросу невозможно. Уточните, пожалуйста, какой именно товар из доставленных заказов вы хотите вернуть."
+   }
+  }
+ ]
+}

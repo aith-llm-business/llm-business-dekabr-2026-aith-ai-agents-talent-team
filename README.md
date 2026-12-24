@@ -18,7 +18,7 @@
 |---|---|---|
 | ЧП1 · Задача и контекст | [Бизнес-задача](#бизнес-задача), [границы MVP](#границы-mvp) и [пример обращения до и после внедрения](#как-обрабатывается-обращение-до-и-после-внедрения) | [План ЧП1](planning/checkpoint-1.md) |
 | ЧП2 · Сборка контекста | [Отчёт и выводы](results/checkpoint-2/README.md) · [Все 30 обращений](results/checkpoint-2/cases.md) · [Данные прогона](results/checkpoint-2/deepseek.json) · [Как повторить проверку](#как-повторить-проверку) | [План ЧП2](planning/checkpoint-2.md) |
-| ЧП3 | Результатов пока нет | [План команды](planning/checkpoint-3.md) |
+| ЧП3 · Экономика пайплайна | [Отчёт и выбор модели](results/checkpoint-3/README.md) · [Таблицы](results/checkpoint-3/tables.md) · [График](results/checkpoint-3/costs.png) | [План ЧП3](planning/checkpoint-3.md) |
 | ЧП4 | Результатов пока нет | [План команды](planning/checkpoint-4.md) |
 
 В [бэклоге](planning/BACKLOG.md) собираем идеи и варианты в проработке.

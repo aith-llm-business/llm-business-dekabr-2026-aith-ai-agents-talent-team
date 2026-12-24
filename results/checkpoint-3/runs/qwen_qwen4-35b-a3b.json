@@ -1,0 +1,6318 @@
+{
+ "config": {
+  "model": {
+   "id": "qwen/qwen4-35b-a3b",
+   "open_source": true,
+   "price_usd_per_mtok": {
+    "input": 0.06,
+    "cached": 0.03,
+    "output": 0.36
+   }
+  },
+  "llm_args": {
+   "api_base": "https://disputa.ru/api/llm/v1",
+   "num_retries": 0,
+   "max_retries": 0,
+   "temperature": 0,
+   "max_tokens": 2048,
+   "tool_choice": "required",
+   "parallel_tool_calls": false
+  },
+  "priced_on": "2026-12-23",
+  "max_calls": 15,
+  "turn_timeout": 45,
+  "session_timeout": 180,
+  "repeats": 2,
+  "workers": 2,
+  "requests_per_minute": 55,
+  "packages": {
+   "tau2": "2.0.0",
+   "litellm": "1.82.6",
+   "openai": "3.74.1"
+  },
+  "sha256": {
+   "agent/instructions.txt": "e577e32514545334ec4d80c52bfe1a3c841c10d7343ec8403f03784a0b0686fb",
+   "agent/policy.md": "2c9652afbce57d6e087768d37cda64d31c53d50b3e3225cfdb791bac66466467",
+   "agent/loop.py": "0c02ed15cf63697b6ad8e338b2305f2d23b970dca07fc5528ee7182fe1627a97",
+   "contracts/finish_context.py": "2f2d33c30ca2a5d0d7e8c8ee7a88efe028cd3eb85a58192a930fe910fcb13a43",
+   "contracts/protocol.py": "0010d307120a5b1aad7b6f9ace931bead7cadfb70a184d9db13a10d1b7a54b46",
+   "store/retail.py": "902434a9723cfcb228570281ec05c34dbc41eecdc5ee01d1526afadff4f985c2",
+   "evals/cases.py": "7351d213472f7438ac35a1fdf69a841cfe6527c117c850033fe50d0adf270192",
+   "evals/rubrics.py": "94bc98363f47f5380e944fa68025e6ea61cdf43a577ea84d6541cffb80b5a69d",
+   "evals/runner.py": "554c655540bee1ca9c21a2014fe41b11c6743e7dd5977fb3a79e78e3e1866d7e",
+   "evals/data/cases.json": "2e214a3c3a54cc2d803a8e24811aae26a08ab51ecee33a5a571593ec0680b8bc",
+   "evals/data/retail.jsonl": "4b222fab164d22b64486d64cd8cf8fb27cf5622ab5c700a2b3b868b9f9dc0ceb"
+  },
+  "cp3_sha256": {
+   "draft.py": "310d86035263ad65d2afc44a15e51928130fae4c31ae6efc4aa8a2e7453859c0",
+   "run.py": "b44e85ff79412341d785de18bbe4317253dc36e78b1c5b7138309f1379c2d2e7",
+   "usage.py": "c5d5afc90ac008fb53488331c5e79314c13ac472bb746ea6352407710173bfb8",
+   "models.json": "98f0b6fa5e7d409ab82697146b20cf02955ee97f690b0c19f97fd00d09bec1e5"
+  },
+  "started_utc": "2026-12-23T20:28:16.608237+00:00"
+ },
+ "rows": [
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-0",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9711842"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 3.188,
+   "model_calls": 3,
+   "input_tokens": 7550,
+   "output_tokens": 559,
+   "cached_tokens": 2176,
+   "calls_without_usage": 0,
+   "cost_usd": 0.00038846799999999994,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2623,
+     "output_tokens": 60,
+     "cached_tokens": 0,
+     "billed_usd": 0.00017898,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Inworld",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.735
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2794,
+     "output_tokens": 71,
+     "cached_tokens": 2176,
+     "billed_usd": 6.8458e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "NextBit",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.703
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2133,
+     "output_tokens": 428,
+     "cached_tokens": 0,
+     "billed_usd": 0.00014103,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.75
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "lookup_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W9711842",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "lookup_order",
+      "kind": "reply",
+      "order_ids": [
+       "#W9711842"
+      ]
+     }
+    ],
+    "message": "Здравствуйте! Проверил ваш заказ #W9711842 — он находится в статусе «cancelled» (отменён).\n\nСостав заказа: Sunglasses — оправа чёрного цвета, линзы зелёного цвета, тип линз non-polarized, материал оправы metal, в количестве 1 шт., цена за единицу 281,48.\n\nДанных о причине отмены и о способе/дате возврата средств в карточке заказа нет, поэтому сообщить их я не могу. Если вам нужна информация о возврате или дальнейших действиях по этому заказу, уточните, пожалуйста, что именно вас интересует, и я передам запрос дальше."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-20",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W4967593"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 3.156,
+   "model_calls": 3,
+   "input_tokens": 8910,
+   "output_tokens": 474,
+   "cached_tokens": 0,
+   "calls_without_usage": 0,
+   "cost_usd": 0.00060549,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3103,
+     "output_tokens": 37,
+     "cached_tokens": 0,
+     "billed_usd": 9.975e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.734
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3471,
+     "output_tokens": 71,
+     "cached_tokens": 0,
+     "billed_usd": 0.00023382,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.875
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2336,
+     "output_tokens": 366,
+     "cached_tokens": 0,
+     "billed_usd": 0.00027192,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Inworld",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.547
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "lookup_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W4967593",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "lookup_order",
+      "kind": "reply",
+      "order_ids": [
+       "#W4967593"
+      ]
+     }
+    ],
+    "message": "Здравствуйте! По заказу #W4967593 статус — «processed» (заказ обработан, в доставке на текущем этапе). В него входят 4 позиции по 1 штуке каждая:\n\n1. Office Chair — кожа, синий, без подлокотников, стандартная высота спинки — 471,82\n2. Electric Toothbrush — синий, высокие настройки скорости, батарейки типа AA — 188,67\n3. Backpack — серый, малый размер, нейлон, отделение для ноутбука — 206,03\n4. Wristwatch — кожаный ремешок, белый циферблат — 1 985,30\n\nИтого оплачено: 2 851,82. Если понадобится изменить или вернуть этот заказ, сообщите — но обратите внимание, что для отмены подходит только статус «pending», а возврат возможен для доставленных заказов."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-37",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9348897"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 3.907,
+   "model_calls": 3,
+   "input_tokens": 8552,
+   "output_tokens": 505,
+   "cached_tokens": 0,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0006949199999999999,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2601,
+     "output_tokens": 37,
+     "cached_tokens": 0,
+     "billed_usd": 0.00016938,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DekaLLM",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.328
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3543,
+     "output_tokens": 71,
+     "cached_tokens": 0,
+     "billed_usd": 0.00023814,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.688
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2408,
+     "output_tokens": 397,
+     "cached_tokens": 0,
+     "billed_usd": 0.0002874,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.891
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "lookup_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W9348897",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "lookup_order",
+      "kind": "reply",
+      "order_ids": [
+       "#W9348897"
+      ]
+     }
+    ],
+    "message": "Проверил заказ #W9348897 — статус: pending (ожидает обработки). Оплачено по нему 116698 центов, то есть 1166.98.\n\nСостав заказа (по 1 единице каждого товара):\n• Action Camera — 4K, водонепроницаемая, цвет silver — 481.50\n• Patio Umbrella — 6 ft, зелёная, olefin, авто-наклон — 288.82\n• Desk Lamp — silver, низкая яркость, питание от батарей — 150.01\n• T-Shirt — чёрная, XXL, хлопок, круглый вырез — 53.27\n• Backpack — зелёная, малый размер, полиэстер, отделение для камеры — 193.38\n\nИтого: 1166.98. Если понадобится что-то ещё по этому заказу — сообщите."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-43",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7895761"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 3.141,
+   "model_calls": 3,
+   "input_tokens": 9009,
+   "output_tokens": 471,
+   "cached_tokens": 2304,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0005787720000000001,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3096,
+     "output_tokens": 59,
+     "cached_tokens": 0,
+     "billed_usd": 0.000207,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.718
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3524,
+     "output_tokens": 71,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000105672,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.75
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2389,
+     "output_tokens": 341,
+     "cached_tokens": 0,
+     "billed_usd": 0.0002661,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.657
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "lookup_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W7895761",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "lookup_order",
+      "kind": "reply",
+      "order_ids": [
+       "#W7895761"
+      ]
+     }
+    ],
+    "message": "Вот состав заказа #W7895761 (статус: доставлен):\n\n1. Tablet — 8-inch, 64GB, чёрный; 1 шт., 962,34\n2. Action Camera — 4K, без водозащиты, чёрный; 1 шт., 522,86\n3. Mechanical Keyboard — тактические переключатели, без подсветки, 60%; 1 шт., 254,56\n4. Vacuum Cleaner — циклонный (canister), с мешком для пыли, беспроводной; 1 шт., 655,59\n5. Smart Thermostat — совместимость с Apple HomeKit, чёрный; 1 шт., 262,47\n\nИтого оплачено: 2 657,82."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-19",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W2890441"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W1267569"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 6.218,
+   "model_calls": 5,
+   "input_tokens": 15917,
+   "output_tokens": 761,
+   "cached_tokens": 5760,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0007204199999999999,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2612,
+     "output_tokens": 36,
+     "cached_tokens": 0,
+     "billed_usd": 0.00016968,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Inworld",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.656
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3149,
+     "output_tokens": 37,
+     "cached_tokens": 0,
+     "billed_usd": 0.00010113,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.515
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3516,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 4.6476e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.5
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3945,
+     "output_tokens": 71,
+     "cached_tokens": 3456,
+     "billed_usd": 3.2634e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.579
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2695,
+     "output_tokens": 580,
+     "cached_tokens": 0,
+     "billed_usd": 0.0003705,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "CoreWeave",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 3.968
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "cancel_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W1267569",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "cancel_order",
+      "kind": "request",
+      "order_ids": [
+       "#W1267569"
+      ]
+     }
+    ],
+    "message": "Здравствуйте! Подготовил черновик заявки на отмену.\n\nЗаказ #W1267569 — статус «ожидает обработки», к отмене допустим. В заказе 5 позиций: Gaming Mouse (белый, лазерный сенсор, беспроводные), Headphones (накладные, беспроводные, чёрные), Air Purifier (средняя площадь, HEPA, ночной режим), Smart Thermostat (совместимость с Amazon Alexa, нержавеющая сталь), Wireless Earbuds (чёрные, 6 часов, IPX7). Сумма оплачена: 1492,99.\n\nЧтобы оформить отмену, укажите, пожалуйста:\n1) причину отмены — «больше не нужен» или «ошибся при оформлении» (другие причины не принимаются);\n2) способ возврата денег — на какой метод возврата их зачислить.\n\nНичего не отменено: как только вы подтвердите причину и способ возврата, заявка будет передана на исполнение."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-30",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9319364"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9373487"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W2692684"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5481803"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7449508"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 8.015,
+   "model_calls": 8,
+   "input_tokens": 24200,
+   "output_tokens": 1062,
+   "cached_tokens": 6912,
+   "calls_without_usage": 0,
+   "cost_usd": 0.001227666,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2621,
+     "output_tokens": 49,
+     "cached_tokens": 0,
+     "billed_usd": 0.0001749,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.718
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2709,
+     "output_tokens": 37,
+     "cached_tokens": 0,
+     "billed_usd": 0.00017586,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.578
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2873,
+     "output_tokens": 37,
+     "cached_tokens": 0,
+     "billed_usd": 0.0001857,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.797
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3034,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 6.4032e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.594
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3196,
+     "output_tokens": 37,
+     "cached_tokens": 0,
+     "billed_usd": 0.00020508,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.578
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3421,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 8.7252e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.0
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3649,
+     "output_tokens": 96,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000122172,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.828
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2697,
+     "output_tokens": 732,
+     "cached_tokens": 0,
+     "billed_usd": 0.00021267,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.922
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "cancel_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W9373487",
+        "item_id": null,
+        "quantity": null
+       },
+       {
+        "order_id": "#W5481803",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "cancel_order",
+      "kind": "request",
+      "order_ids": [
+       "#W9373487",
+       "#W5481803"
+      ]
+     }
+    ],
+    "message": "Черновик ответа покупателю.\n\nЗапрошено: отменить все заказы, для которых отмена ещё доступна.\n\nНайдены два заказа со статусом «pending» (отмена возможна):\n\n1) Заказ #W9373487 — Portable Charger (20000mAh, Wireless, синий), 1 шт., оплачено 109,27.\n2) Заказ #W5481803 — Electric Kettle (1,5 л, стекло, белый), 1 шт., и Hiking Boots (размер 8, синтетика, без водозащиты), 1 шт.; оплачено 397,26.\n\nОстальные заказы (#W9319364 — processed, #W2692684, #W7449508 — delivered) под отмену не подходят.\n\nЧто нужно уточнить у покупателя перед оформлением:\n— Причина отмены по каждому заказу: «больше не нужен» или «заказан по ошибке» (другие причины не принимаются).\n— Подтверждение, что отменяем именно эти два заказа.\n\nПосле получения ответа и подтверждения черновик заявки на отмену заказов #W9373487 и #W5481803 будет передан на исполнение. Действие пока НЕ выполнено."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-41",
+   "repeat": 1,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.563,
+   "model_calls": 2,
+   "input_tokens": 6267,
+   "output_tokens": 81,
+   "cached_tokens": 0,
+   "calls_without_usage": 0,
+   "cost_usd": 0.00030525,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.11,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3098,
+     "output_tokens": 54,
+     "cached_tokens": 0,
+     "billed_usd": 0.00020532,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.0
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.312,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3169,
+     "output_tokens": 27,
+     "cached_tokens": 0,
+     "billed_usd": 9.993e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.563
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-54",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W2586676"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5400801"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W4597054"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W4836353"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7773202"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7342738"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 9.328,
+   "model_calls": 9,
+   "input_tokens": 31213,
+   "output_tokens": 742,
+   "cached_tokens": 21922,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000890346,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2624,
+     "output_tokens": 36,
+     "cached_tokens": 2560,
+     "billed_usd": 2.448e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Inworld",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.593
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.532,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2722,
+     "output_tokens": 37,
+     "cached_tokens": 0,
+     "billed_usd": 0.00017664,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Inworld",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.875
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.718,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3011,
+     "output_tokens": 37,
+     "cached_tokens": 2709,
+     "billed_usd": 3.9567e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Inworld",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.813
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 4.234,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3312,
+     "output_tokens": 37,
+     "cached_tokens": 2725,
+     "billed_usd": 5.6715e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Inworld",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.672
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.735,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3676,
+     "output_tokens": 37,
+     "cached_tokens": 2743,
+     "billed_usd": 7.7529e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Inworld",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.703
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.922,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3915,
+     "output_tokens": 37,
+     "cached_tokens": 3648,
+     "billed_usd": 4.0284e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Inworld",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.093
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.313,
+     "ok": true,
+     "error": null,
+     "input_tokens": 4075,
+     "output_tokens": 37,
+     "cached_tokens": 3667,
+     "billed_usd": 4.8801e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Inworld",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.219
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.421,
+     "ok": true,
+     "error": null,
+     "input_tokens": 4446,
+     "output_tokens": 96,
+     "cached_tokens": 3870,
+     "billed_usd": 8.073e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Inworld",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.891
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.031,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3432,
+     "output_tokens": 388,
+     "cached_tokens": 0,
+     "billed_usd": 0.0003456,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.469
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "cancel_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W4836353",
+        "item_id": null,
+        "quantity": null
+       },
+       {
+        "order_id": "#W7342738",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "cancel_order",
+      "kind": "request",
+      "order_ids": [
+       "#W4836353",
+       "#W7342738"
+      ]
+     }
+    ],
+    "message": "Здравствуйте! Подготовил черновик на отмену двух ваших заказов со статусом «ожидает обработки»:\n\n1) Заказ #W4836353 — механическая клавиатура (1 шт., 268,77) и смартфон (1 шт., 1161,04); оплачено 1429,81.\n2) Заказ #W7342738 — электрическая зубная щётка, бутылка для воды, беспроводные наушники и набор гантелей (по 1 шт.); оплачено 1030,40.\n\nОстальные ваши заказы уже со статусом «отменён» или доставлены, их не трогаем.\n\nДля оформления отмены, пожалуйста, подтвердите оба заказа и укажите причину отмены — «больше не нужно» или «заказан по ошибке» (другая причина не принимается). После подтверждения деньги поGift-карте вернутся сразу, иначе — в течение 5–7 рабочих дней на исходный способ оплаты. Ни одно действие пока не выполнено."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-89",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W4680753"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W1630030"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 4.765,
+   "model_calls": 6,
+   "input_tokens": 17161,
+   "output_tokens": 499,
+   "cached_tokens": 6912,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000815316,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 1.297,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3095,
+     "output_tokens": 29,
+     "cached_tokens": 0,
+     "billed_usd": 0.00019614,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.563
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 2.14,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2694,
+     "output_tokens": 16,
+     "cached_tokens": 2304,
+     "billed_usd": 3.6072e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.516
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 4.531,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2752,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 4.7112e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.984
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.954,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3046,
+     "output_tokens": 58,
+     "cached_tokens": 0,
+     "billed_usd": 0.00020364,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.656
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.719,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3206,
+     "output_tokens": 82,
+     "cached_tokens": 2304,
+     "billed_usd": 9.0552e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.718
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.969,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2368,
+     "output_tokens": 277,
+     "cached_tokens": 0,
+     "billed_usd": 0.0002418,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.328
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W1630030",
+        "item_id": "4458619711",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "request",
+      "order_ids": [
+       "W1630030"
+      ]
+     }
+    ],
+    "message": "Здравствуйте! Подтверждаю возврат по заказу #W1630030 (статус: доставлен) — электрический чайник Electric Kettle, 2 л, нержавеющая сталь, белый, 1 шт., стоимостью 153,81. Пожалуйста, укажите способ возврата денег: возврат на исходный способ оплаты или на действующую подарочную карту. Также подтвердите, что вернуть нужно именно эту позицию и других товаров из заказа нет. После вашего подтверждения заявка на возврат будет оформлена, и вам придёт письмо с инструкциями по отправке товара."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-80",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7209932"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W1762492"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 9.439,
+   "model_calls": 5,
+   "input_tokens": 13975,
+   "output_tokens": 532,
+   "cached_tokens": 11613,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000264471,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 2.391,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2616,
+     "output_tokens": 36,
+     "cached_tokens": 2560,
+     "billed_usd": 2.4e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Inworld",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 3.125
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.687,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2674,
+     "output_tokens": 37,
+     "cached_tokens": 2560,
+     "billed_usd": 2.784e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Inworld",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.953
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.672,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2909,
+     "output_tokens": 37,
+     "cached_tokens": 2618,
+     "billed_usd": 3.8634e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Inworld",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.907
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.718,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3268,
+     "output_tokens": 82,
+     "cached_tokens": 2723,
+     "billed_usd": 7.0389e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Inworld",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.891
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.734,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2508,
+     "output_tokens": 340,
+     "cached_tokens": 1152,
+     "billed_usd": 0.000103608,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.563
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W1762492",
+        "item_id": "2407258246",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "request",
+      "order_ids": [
+       "#W1762492"
+      ]
+     }
+    ],
+    "message": "Здравствуйте! Подготовил черновик заявки на возврат.\n\nЗаказ #W1762492 (статус: доставлен) — возврат одной позиции: наручные часы Wristwatch (ремешок: металл, цвет циферблата: белый), 1 шт., стоимостью 1822,82. Остальные позиции этого заказа ( треккинговые ботинки, бутылка для воды, кроссовки для бега) остаются у вас и не возвращаются.\n\nДля оформления возврата укажите, пожалуйста, способ возврата денег: они должны уйти либо на исходный способ оплаты по заказу #W1762492, либо на существуюшую подарочную карту. Как только вы подтвердите заказ и способ возврата, заявка будет передана в обработку, и вам на почту придёт инструкция по отправке товара."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-25",
+   "repeat": 1,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 2.547,
+   "model_calls": 2,
+   "input_tokens": 6273,
+   "output_tokens": 105,
+   "cached_tokens": 2304,
+   "calls_without_usage": 0,
+   "cost_usd": 0.00014142600000000002,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 3.234,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3101,
+     "output_tokens": 78,
+     "cached_tokens": 0,
+     "billed_usd": 0.00010707,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.938
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.797,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3172,
+     "output_tokens": 27,
+     "cached_tokens": 2304,
+     "billed_usd": 3.4356e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.609
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-106",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7619352"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W3388163"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W2297866"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 5.203,
+   "model_calls": 6,
+   "input_tokens": 18506,
+   "output_tokens": 515,
+   "cached_tokens": 12672,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000571056,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.344,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2620,
+     "output_tokens": 44,
+     "cached_tokens": 2304,
+     "billed_usd": 4.1712e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.812
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2688,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 4.3272e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.672
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.657,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3058,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 6.5472e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.593
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.688,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3498,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 9.1872e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.64
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3737,
+     "output_tokens": 120,
+     "cached_tokens": 3456,
+     "billed_usd": 7.0428e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.157
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 12.093,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2905,
+     "output_tokens": 240,
+     "cached_tokens": 0,
+     "billed_usd": 0.0002583,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "NextBit",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.329
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W3388163",
+        "item_id": "5565631513",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "request",
+      "order_ids": [
+       "#W3388163"
+      ]
+     }
+    ],
+    "message": "Черновик заявки на возврат. Заказ #W3388163 (статус: доставлен) — возврат беспроводных наушников Wireless Earbuds (чёрный, 6 часов автономности, защита IPX7), 1 шт. Остальные позиции этого заказа к возврату не заявлены. Для оформления возврата укажите, пожалуйста, способ возврата денег: на исходный способ оплаты или на действующую подарочную карту. После подтверждения статус заказа изменится на «return requested», и вам на почту придёт инструкция по отправке товара. Действие пока не выполнено."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-16",
+   "repeat": 1,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.844,
+   "model_calls": 2,
+   "input_tokens": 6295,
+   "output_tokens": 108,
+   "cached_tokens": 0,
+   "calls_without_usage": 0,
+   "cost_usd": 0.00031623,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 7.234,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3112,
+     "output_tokens": 81,
+     "cached_tokens": 0,
+     "billed_usd": 0.00021588,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.078
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 4.594,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3183,
+     "output_tokens": 27,
+     "cached_tokens": 0,
+     "billed_usd": 0.00010035,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.766
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-66",
+   "repeat": 1,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.547,
+   "model_calls": 2,
+   "input_tokens": 6271,
+   "output_tokens": 96,
+   "cached_tokens": 4608,
+   "calls_without_usage": 0,
+   "cost_usd": 7.4082e-05,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3100,
+     "output_tokens": 59,
+     "cached_tokens": 2304,
+     "billed_usd": 3.7956e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.906
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3171,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 3.6126e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.641
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-59",
+   "repeat": 1,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.093,
+   "model_calls": 2,
+   "input_tokens": 6279,
+   "output_tokens": 86,
+   "cached_tokens": 4608,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000145044,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3103,
+     "output_tokens": 59,
+     "cached_tokens": 2304,
+     "billed_usd": 7.6092e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.594
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3176,
+     "output_tokens": 27,
+     "cached_tokens": 2304,
+     "billed_usd": 6.8952e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.484
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-46",
+   "repeat": 1,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.423,
+   "model_calls": 2,
+   "input_tokens": 6277,
+   "output_tokens": 84,
+   "cached_tokens": 0,
+   "calls_without_usage": 0,
+   "cost_usd": 0.00030351,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.843,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3103,
+     "output_tokens": 57,
+     "cached_tokens": 0,
+     "billed_usd": 0.00010335,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.735
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.015,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3174,
+     "output_tokens": 27,
+     "cached_tokens": 0,
+     "billed_usd": 0.00020016,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.688
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-72",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5270061"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7032009"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W1519594"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5782623"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 6.499,
+   "model_calls": 7,
+   "input_tokens": 21677,
+   "output_tokens": 1050,
+   "cached_tokens": 14976,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000824988,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.782,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2631,
+     "output_tokens": 82,
+     "cached_tokens": 2304,
+     "billed_usd": 5.6052e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.859
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.453,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2709,
+     "output_tokens": 50,
+     "cached_tokens": 2304,
+     "billed_usd": 4.9212e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.688
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3011,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 6.2652e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.812
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.969,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3243,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 7.6572e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.656
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3474,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 9.0432e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.75
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3708,
+     "output_tokens": 266,
+     "cached_tokens": 3456,
+     "billed_usd": 0.000121248,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.172
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2901,
+     "output_tokens": 541,
+     "cached_tokens": 0,
+     "billed_usd": 0.00036882,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.562
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "cancel_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W5270061",
+        "item_id": null,
+        "quantity": null
+       },
+       {
+        "order_id": "#W7032009",
+        "item_id": null,
+        "quantity": null
+       },
+       {
+        "order_id": "#W5782623",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     },
+     {
+      "intent": "return_item",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W1519594",
+        "item_id": "9472539378",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "cancel_order",
+      "kind": "request",
+      "order_ids": [
+       "#W5270061",
+       "#W7032009",
+       "#W5782623"
+      ]
+     },
+     {
+      "intent": "return_item",
+      "kind": "request",
+      "order_ids": [
+       "#W1519594"
+      ]
+     }
+    ],
+    "message": "Здравствуйте! Подготовил черновик по вашему запросу.\n\nОтмена (все три заказа сейчас со статусом «pending», их ещё можно отменить):\n1. Заказ #W5270061 — рюкзак (navy, small, nylon, laptop), камера домашняя (4K, 130 градусов, Wi-Fi), настольная лампа (silver, low, battery). Оплачено 626,94.\n2. Заказ #W7032009 — очиститель воздуха (small, HEPA, night mode), рюкзак (grey, small, nylon, laptop). Оплачено 724,34.\n3. Заказ #W5782623 — рюкзак (navy, small, nylon, laptop), парфюм (woody, 50ml, women). Оплачено 492,20.\n\nДля каждой отмены нужно указать причину — допустимы только «больше не нужен» или «заказан по ошибке». Пожалуйста, подтвердите отмену всех трёх заказов и сообщите причину для каждого.\n\nВозврат из доставленного заказа:\n4. Заказ #W1519594 (доставлен) — возврат электрочайника (1.5L, glass, white), 1 шт., стоимостью 143,72. Беспроводные наушники в возврате не значатся — подтвердите, что возвращать нужно только электрочайник. Также сообщите способ возврата денег: возврат возможен на исходный способ оплаты или на существуюшую подарочную карту.\n\nНичего пока не оформлено — жду вашего подтверждения и указанных причин."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-35",
+   "repeat": 1,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.594,
+   "model_calls": 2,
+   "input_tokens": 6283,
+   "output_tokens": 87,
+   "cached_tokens": 2304,
+   "calls_without_usage": 0,
+   "cost_usd": 0.00024207600000000003,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.062,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3105,
+     "output_tokens": 58,
+     "cached_tokens": 0,
+     "billed_usd": 0.00020718,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.735
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.922,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3178,
+     "output_tokens": 29,
+     "cached_tokens": 2304,
+     "billed_usd": 3.4896e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.859
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-82",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W3069600"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W2598834"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W8171054"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9571698"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 14.422,
+   "model_calls": 7,
+   "input_tokens": 21802,
+   "output_tokens": 630,
+   "cached_tokens": 13962,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000739086,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2614,
+     "output_tokens": 34,
+     "cached_tokens": 2560,
+     "billed_usd": 2.316e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Inworld",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.578
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.047,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2692,
+     "output_tokens": 37,
+     "cached_tokens": 2560,
+     "billed_usd": 2.892e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Inworld",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.797
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3057,
+     "output_tokens": 37,
+     "cached_tokens": 0,
+     "billed_usd": 0.00019674,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Inworld",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.813
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3217,
+     "output_tokens": 37,
+     "cached_tokens": 2720,
+     "billed_usd": 5.13e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Inworld",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.766
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3450,
+     "output_tokens": 37,
+     "cached_tokens": 2732,
+     "billed_usd": 6.4596e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Inworld",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.734
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3815,
+     "output_tokens": 197,
+     "cached_tokens": 3390,
+     "billed_usd": 0.00010659,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Inworld",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 9.562
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 3.797,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2957,
+     "output_tokens": 251,
+     "cached_tokens": 0,
+     "billed_usd": 0.00026778,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.157
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "ambiguous",
+      "matches": [
+       {
+        "order_id": "#W3069600",
+        "item_id": "8551474201",
+        "quantity": 1
+       },
+       {
+        "order_id": "#W9571698",
+        "item_id": "6065192424",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "clarify",
+      "order_ids": [
+       "#W3069600",
+       "#W9571698"
+      ]
+     }
+    ],
+    "message": "Найдено два заказа с планшетом, поэтому уточните, пожалуйста, какой именно из них вы хотите вернуть: 1) заказ #W3069600 — планшет Tablet, 8-inch, 64GB, silver; 2) заказ #W9571698 — планшет Tablet, 8-inch, 128GB, gold. Также сообщите, на какой способ возврата денег оформить возмещение (он должен быть тем же, что при оплате заказа, либо одной из ваших действующих подарочных карт). После вашего подтверждения черновик заявки на возврат будет отправлен на исполнение — само действие пока не выполнено."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-44",
+   "repeat": 1,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 1,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "rejected"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 3.485,
+   "model_calls": 2,
+   "input_tokens": 5328,
+   "output_tokens": 207,
+   "cached_tokens": 4608,
+   "calls_without_usage": 0,
+   "cost_usd": 0.00013154399999999999,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.219,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2620,
+     "output_tokens": 30,
+     "cached_tokens": 2304,
+     "billed_usd": 3.6672e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.281
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2708,
+     "output_tokens": 177,
+     "cached_tokens": 2304,
+     "billed_usd": 9.4872e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 5,
+     "has_text": false,
+     "seconds": 1.188
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-93",
+   "repeat": 1,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.218,
+   "model_calls": 2,
+   "input_tokens": 6259,
+   "output_tokens": 114,
+   "cached_tokens": 4608,
+   "calls_without_usage": 0,
+   "cost_usd": 7.696199999999999e-05,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3094,
+     "output_tokens": 79,
+     "cached_tokens": 2304,
+     "billed_usd": 4.1376e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.625
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3165,
+     "output_tokens": 35,
+     "cached_tokens": 2304,
+     "billed_usd": 3.5586e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.593
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-11",
+   "repeat": 1,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.407,
+   "model_calls": 2,
+   "input_tokens": 6267,
+   "output_tokens": 101,
+   "cached_tokens": 2304,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000140526,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3097,
+     "output_tokens": 72,
+     "cached_tokens": 0,
+     "billed_usd": 0.00010587,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.782
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3170,
+     "output_tokens": 29,
+     "cached_tokens": 2304,
+     "billed_usd": 3.4656e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.625
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-96",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W6750959"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W3407479"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 6.233,
+   "model_calls": 5,
+   "input_tokens": 15850,
+   "output_tokens": 913,
+   "cached_tokens": 6912,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000579876,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3093,
+     "output_tokens": 61,
+     "cached_tokens": 0,
+     "billed_usd": 0.00010377,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.046
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.594,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3151,
+     "output_tokens": 49,
+     "cached_tokens": 2304,
+     "billed_usd": 7.5372e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.672
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3382,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 8.4912e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.703
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 3.688,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3749,
+     "output_tokens": 56,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000113772,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.687
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.86,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2475,
+     "output_tokens": 710,
+     "cached_tokens": 0,
+     "billed_usd": 0.00020205,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 3.125
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "empty",
+      "matches": []
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "reply",
+      "order_ids": [
+       "#W6750959",
+       "#W3407479"
+      ]
+     }
+    ],
+    "message": "Проверил ваши заказы по запросу о возврате электронной книги. Оформить возврат сейчас нельзя ни по одному из них: в заказе #W6750959 есть товар E-Reader (7-inch, Wi-Fi + Cellular, 32GB), но сам заказ пока не доставлен (статус pending), а в заказе #W3407479 есть E-Reader (6-inch, Wi-Fi, 8GB), однако его статус — processed, то есть он тоже ещё не доставлен. Возврат возможен только для доставленного заказа. Пожалуйста, сообщите, когда заказ с электронной книгой будет доставлен, и уточните: 1) по какому именно заказу нужен возврат, 2) причину возврата, 3) способ получения денег — на исходный способ оплаты или на действующую подарочную карту. После этого я подготовлю заявку на возврат."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-58",
+   "repeat": 1,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5838674"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W4284542"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W2782744"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 5.734,
+   "model_calls": 6,
+   "input_tokens": 18485,
+   "output_tokens": 512,
+   "cached_tokens": 9216,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0006327180000000001,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 1.625,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2618,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 3.9072e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.828
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2686,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 4.3152e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.0
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3141,
+     "output_tokens": 37,
+     "cached_tokens": 0,
+     "billed_usd": 0.00020178,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.734
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.734,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3447,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 8.8812e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.797
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 2.688,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3730,
+     "output_tokens": 89,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000124512,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.109
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 3.703,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2863,
+     "output_tokens": 275,
+     "cached_tokens": 0,
+     "billed_usd": 0.00013539,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.266
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "empty",
+      "matches": []
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "reply",
+      "order_ids": []
+     }
+    ],
+    "message": "Здравствуйте! Мы проверили ваши покупки и не нашли в них наручные часы: товар с таким названием в ваших заказах отсутствует, поэтому оформить возврат на часы сейчас невозможно. Пожалуйста, уточните: если вы имели в виду другой товар (например, настенные часы или иной предмет), сообщите его точное название и номер заказа, а также укажите способ возврата денег — на исходный способ оплаты или на действующую подарочную карту. После этого мы подготовим заявку на возврат."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-0",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9711842"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 2.5,
+   "model_calls": 3,
+   "input_tokens": 8029,
+   "output_tokens": 356,
+   "cached_tokens": 2176,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000379048,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3102,
+     "output_tokens": 60,
+     "cached_tokens": 0,
+     "billed_usd": 0.00010386,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.562
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.75,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2794,
+     "output_tokens": 71,
+     "cached_tokens": 2176,
+     "billed_usd": 6.8458e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "NextBit",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.563
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.593,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2133,
+     "output_tokens": 225,
+     "cached_tokens": 0,
+     "billed_usd": 0.00020673,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "NextBit",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.375
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "lookup_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W9711842",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "lookup_order",
+      "kind": "reply",
+      "order_ids": [
+       "#W9711842"
+      ]
+     }
+    ],
+    "message": "Здравствуйте! Проверил ваш заказ #W9711842 — он находится в статусе «cancelled» (отменён). В заказе была одна позиция: Sunglasses (оправа чёрная, линзы зелёные, тип линз неполяризационные, материал оправы металл) в количестве 1 шт. по цене 281,48. Если вам нужны подробности по причине отмены или возврату средств, уточните, пожалуйста, что именно вас интересует."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-20",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W4967593"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 5.547,
+   "model_calls": 3,
+   "input_tokens": 8910,
+   "output_tokens": 524,
+   "cached_tokens": 2304,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000591912,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 4.328,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3103,
+     "output_tokens": 60,
+     "cached_tokens": 0,
+     "billed_usd": 0.00020778,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.75
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.985,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3471,
+     "output_tokens": 71,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000102492,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.812
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.953,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2336,
+     "output_tokens": 393,
+     "cached_tokens": 0,
+     "billed_usd": 0.00028164,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 3.985
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "lookup_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W4967593",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "lookup_order",
+      "kind": "reply",
+      "order_ids": [
+       "#W4967593"
+      ]
+     }
+    ],
+    "message": "Заказ #W4967593 находится в статусе «processed» — он оплачен и обрабатывается, но пока не доставлен. Состав заказа: 1) Office Chair — кожа, синий цвет, без подлокотников, стандартная высота спинки, 471,82; 2) Electric Toothbrush — синий, высокие настройки скорости, батарейки типа AA, 188,67; 3) Backpack — серый, малый размер, нейлон, отделение для ноутбука, 206,03; 4) Wristwatch — кожаный ремешок, белый циферблат, 1 985,30. Оплачено всего 2 851,82. Если по этому заказу потребуется отмена или возврат, сообщите — для оформления заявки нужны причина отмены (для заказа в статусе «processed» отмена недоступна) и способ возврата денег."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-37",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9348897"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 5.469,
+   "model_calls": 3,
+   "input_tokens": 9054,
+   "output_tokens": 595,
+   "cached_tokens": 2304,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000442534,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.75,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3103,
+     "output_tokens": 70,
+     "cached_tokens": 0,
+     "billed_usd": 0.00010569,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.109
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.5,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3543,
+     "output_tokens": 71,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000106812,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.953
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2408,
+     "output_tokens": 454,
+     "cached_tokens": 0,
+     "billed_usd": 0.000230032,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Io Net",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 3.407
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "lookup_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W9348897",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "lookup_order",
+      "kind": "reply",
+      "order_ids": [
+       "#W9348897"
+      ]
+     }
+    ],
+    "message": "Проверил заказ #W9348897 — он в статусе «pending» (ожидает обработки). Оплачено по нему 1166,98 USD (116698 центов). Состав заказа: Action Camera (4K, водонепроницаемая, серебристая) — 481,50 USD; Patio Umbrella (6 ft, зелёная, олефин, авто-наклон) — 288,82 USD; Desk Lamp (серебристая, низкая яркость, от батареи) — 150,01 USD; T-Shirt (чёрная, XXL, хлопок, круглый вырез) — 53,27 USD; Backpack (зелёная, маленькая, полиэстер, отделение для камеры) — 193,38 USD. Если нужно, могу уточнить способ оплаты или помочь с изменением/отменой этого заказа."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-43",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7895761"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 3.375,
+   "model_calls": 3,
+   "input_tokens": 8537,
+   "output_tokens": 457,
+   "cached_tokens": 4608,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000414084,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2624,
+     "output_tokens": 60,
+     "cached_tokens": 0,
+     "billed_usd": 0.00017904,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Modal",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.844
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3524,
+     "output_tokens": 71,
+     "cached_tokens": 3456,
+     "billed_usd": 4.0008e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.828
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2389,
+     "output_tokens": 326,
+     "cached_tokens": 1152,
+     "billed_usd": 0.000195036,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.703
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "lookup_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W7895761",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "lookup_order",
+      "kind": "reply",
+      "order_ids": [
+       "#W7895761"
+      ]
+     }
+    ],
+    "message": "Состав заказа #W7895761 (статус: доставлен):\n\n1. Tablet — экран 8 дюймов, 64GB, цвет: чёрный; 1 шт., 962,34 ₽\n2. Action Camera — 4K, без водозащиты, цвет: чёрный; 1 шт., 522,86 ₽\n3. Mechanical Keyboard — тактильные переключатели, без подсветки, формат 60%; 1 шт., 254,56 ₽\n4. Vacuum Cleaner — циклонный тип: каннерный, с мешком, беспроводной; 1 шт., 655,59 ₽\n5. Smart Thermostat — совместимость Apple HomeKit, цвет: чёрный; 1 шт., 262,47 ₽\n\nИтого оплачено: 2657,82 ₽.\n\nЕсли понадобятся возврат или обмен позиций по этому заказу, сообщите, какие именно товары и каким способом вы хотите вернуть средства."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-19",
+   "repeat": 2,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.844,
+   "model_calls": 2,
+   "input_tokens": 5779,
+   "output_tokens": 86,
+   "cached_tokens": 2304,
+   "calls_without_usage": 0,
+   "cost_usd": 0.00016763299999999999,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2617,
+     "output_tokens": 59,
+     "cached_tokens": 0,
+     "billed_usd": 0.000133577,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "Io Net",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.234
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 6.453,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3162,
+     "output_tokens": 27,
+     "cached_tokens": 2304,
+     "billed_usd": 3.4056e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.61
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-30",
+   "repeat": 2,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.407,
+   "model_calls": 2,
+   "input_tokens": 6261,
+   "output_tokens": 90,
+   "cached_tokens": 4608,
+   "calls_without_usage": 0,
+   "cost_usd": 7.2702e-05,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 11.14,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3095,
+     "output_tokens": 64,
+     "cached_tokens": 2304,
+     "billed_usd": 3.8706e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.704
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.093,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3166,
+     "output_tokens": 26,
+     "cached_tokens": 2304,
+     "billed_usd": 3.3996e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.703
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-41",
+   "repeat": 2,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.36,
+   "model_calls": 2,
+   "input_tokens": 6267,
+   "output_tokens": 97,
+   "cached_tokens": 4608,
+   "calls_without_usage": 0,
+   "cost_usd": 7.4142e-05,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 5.062,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3098,
+     "output_tokens": 60,
+     "cached_tokens": 2304,
+     "billed_usd": 3.8076e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.766
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.562,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3169,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 3.6066e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.594
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-54",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W2586676"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5400801"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W4597054"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W4836353"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7773202"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7342738"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 15.39,
+   "model_calls": 9,
+   "input_tokens": 31253,
+   "output_tokens": 1013,
+   "cached_tokens": 19584,
+   "calls_without_usage": 0,
+   "cost_usd": 0.0011235720000000002,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.204,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2629,
+     "output_tokens": 48,
+     "cached_tokens": 2304,
+     "billed_usd": 4.3692e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 8.14
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2727,
+     "output_tokens": 51,
+     "cached_tokens": 2304,
+     "billed_usd": 5.0652e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.844
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3016,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 6.2952e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.734
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3317,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 8.1012e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.594
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3681,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000102852,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.953
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3920,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000117192,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.672
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 4080,
+     "output_tokens": 37,
+     "cached_tokens": 3456,
+     "billed_usd": 6.1128e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.641
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.172,
+     "ok": true,
+     "error": null,
+     "input_tokens": 4451,
+     "output_tokens": 130,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000182532,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.875
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3432,
+     "output_tokens": 599,
+     "cached_tokens": 0,
+     "billed_usd": 0.00042156,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.937
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "cancel_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W4836353",
+        "item_id": null,
+        "quantity": null
+       },
+       {
+        "order_id": "#W7342738",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "cancel_order",
+      "kind": "request",
+      "order_ids": [
+       "#W4836353",
+       "#W7342738"
+      ]
+     }
+    ],
+    "message": "Черновик заявки на отмену заказов покупателя.\n\nК отмене предлагаются два заказа со статусом «pending»:\n\n1) Заказ #W4836353 — Mechanical Keyboard (switch type: linear, backlight: none, size: 80%, 1 шт., 268,77 USD-экв.: 26877 центов) и Smartphone (color: rose gold, storage: 64GB, RAM: 8GB, screen size: 5.8-inch, 1 шт., 116104 цента). Оплачено 142981 цент.\n\n2) Заказ #W7342738 — Electric Toothbrush (color: white, speed settings: low, battery type: rechargeable, 1 шт., 21111 центов), Water Bottle (capacity: 750ml, material: plastic, color: blue, 1 шт., 4930 центов), Wireless Earbuds (color: black, battery life: 8 hours, water resistance: IPX7, 1 шт., 25836 центов), Dumbbell Set (weight range: 5-25 lbs, material: urethane, set type: adjustable, 1 шт., 51163 цента). Оплачено 103040 центов.\n\nЗаказы уже в статусе «cancelled» не затрагивались.\n\nДля оформления отмены необходимо уточнить у покупателя причину по каждому из заказов — допустимы только «больше не нужен» (no longer needed) или «заказан по ошибке» (ordered by mistake). Причина покупателем не указана, поэтому запросите её. Возврат средств при подтверждении производится на исходный способ оплаты: для подарочной карты — сразу, для остальных — в течение 5–7 рабочих дней.\n\nДействие не выполнено: требуется явное подтверждение покупателем номеров заказов и причины отмены."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-89",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W4680753"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W1630030"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 5.719,
+   "model_calls": 6,
+   "input_tokens": 17165,
+   "output_tokens": 495,
+   "cached_tokens": 4608,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000847194,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3095,
+     "output_tokens": 30,
+     "cached_tokens": 0,
+     "billed_usd": 9.825e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.734
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.5,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2695,
+     "output_tokens": 31,
+     "cached_tokens": 0,
+     "billed_usd": 0.00017286,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.766
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2753,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 4.7172e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.812
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3047,
+     "output_tokens": 37,
+     "cached_tokens": 0,
+     "billed_usd": 0.00019614,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.766
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3207,
+     "output_tokens": 82,
+     "cached_tokens": 2304,
+     "billed_usd": 9.0612e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.015
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2368,
+     "output_tokens": 278,
+     "cached_tokens": 0,
+     "billed_usd": 0.00024216,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.61
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W1630030",
+        "item_id": "4458619711",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "request",
+      "order_ids": [
+       "#W1630030"
+      ]
+     }
+    ],
+    "message": "Здравствуйте! Подтверждаю по вашему запросу: возврат электрического чайника возможен по заказу #W1630030 (статус — доставлен). В этом заказе один товар: Electric Kettle, 2 л, нержавеющая сталь, белый — 1 шт. (153,81). Уточните, пожалуйста, что вы подтверждаете возврат именно этого товара по заказу #W1630030, и укажите способ, на который должен быть возвращён платёж (возврат возможен на исходный способ оплаты или на существующую подарочную карту). После вашего подтверждения я оформлю заявку на возврат, и вам придёт письмо с инструкциями по отправке товара."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-80",
+   "repeat": 2,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.14,
+   "model_calls": 2,
+   "input_tokens": 6261,
+   "output_tokens": 112,
+   "cached_tokens": 4608,
+   "calls_without_usage": 0,
+   "cost_usd": 7.6662e-05,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3095,
+     "output_tokens": 85,
+     "cached_tokens": 2304,
+     "billed_usd": 4.2486e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.656
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3166,
+     "output_tokens": 27,
+     "cached_tokens": 2304,
+     "billed_usd": 3.4176e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.484
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-25",
+   "repeat": 2,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.563,
+   "model_calls": 2,
+   "input_tokens": 6273,
+   "output_tokens": 168,
+   "cached_tokens": 4608,
+   "calls_without_usage": 0,
+   "cost_usd": 8.710200000000001e-05,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3101,
+     "output_tokens": 125,
+     "cached_tokens": 2304,
+     "billed_usd": 4.9866e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.813
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3172,
+     "output_tokens": 43,
+     "cached_tokens": 2304,
+     "billed_usd": 3.7236e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.75
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-106",
+   "repeat": 2,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.328,
+   "model_calls": 2,
+   "input_tokens": 6260,
+   "output_tokens": 84,
+   "cached_tokens": 4608,
+   "calls_without_usage": 0,
+   "cost_usd": 7.159200000000002e-05,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3094,
+     "output_tokens": 57,
+     "cached_tokens": 2304,
+     "billed_usd": 3.7416e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.703
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3166,
+     "output_tokens": 27,
+     "cached_tokens": 2304,
+     "billed_usd": 3.4176e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.625
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-16",
+   "repeat": 2,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.656,
+   "model_calls": 2,
+   "input_tokens": 6295,
+   "output_tokens": 101,
+   "cached_tokens": 4608,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000151404,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3112,
+     "output_tokens": 74,
+     "cached_tokens": 2304,
+     "billed_usd": 8.2032e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.875
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3183,
+     "output_tokens": 27,
+     "cached_tokens": 2304,
+     "billed_usd": 6.9372e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.781
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-66",
+   "repeat": 2,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 2.593,
+   "model_calls": 2,
+   "input_tokens": 6273,
+   "output_tokens": 88,
+   "cached_tokens": 2304,
+   "calls_without_usage": 0,
+   "cost_usd": 0.00024198600000000002,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.985,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3100,
+     "output_tokens": 59,
+     "cached_tokens": 0,
+     "billed_usd": 0.00020724,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.078
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3173,
+     "output_tokens": 29,
+     "cached_tokens": 2304,
+     "billed_usd": 3.4746e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.515
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-59",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W2702727"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5690487"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W8268610"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 10.514,
+   "model_calls": 6,
+   "input_tokens": 17220,
+   "output_tokens": 881,
+   "cached_tokens": 11520,
+   "calls_without_usage": 0,
+   "cost_usd": 0.00069372,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.032,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2629,
+     "output_tokens": 24,
+     "cached_tokens": 2304,
+     "billed_usd": 3.5052e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 4.343
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 2.5,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2697,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 4.3812e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.032
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.75,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2918,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 5.7072e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.734
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.016,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3143,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 7.0572e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.046
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.266,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3299,
+     "output_tokens": 243,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000154092,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.531
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2534,
+     "output_tokens": 503,
+     "cached_tokens": 0,
+     "billed_usd": 0.00033312,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.828
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W5690487",
+        "item_id": "3358616356",
+        "quantity": 1
+       }
+      ]
+     },
+     {
+      "intent": "cancel_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W2702727",
+        "item_id": null,
+        "quantity": null
+       },
+       {
+        "order_id": "#W8268610",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "request",
+      "order_ids": [
+       "#W5690487"
+      ]
+     },
+     {
+      "intent": "cancel_order",
+      "kind": "request",
+      "order_ids": [
+       "#W2702727",
+       "#W8268610"
+      ]
+     }
+    ],
+    "message": "Подготовлен черновик по двум обращениям покупателя.\n\n1) Возврат (заказ #W5690487, статус «delivered»): возврат товара Cycling Helmet (размер S, цвет красный, вентиляция low), 1 шт., item_id 3358616356, цена 197,33. Способ возврата денег покупателем не указан — нужно уточнить, на какой способ возврата оформить возмещение (исходный способ оплаты или действующая подарочная карта).\n\n2) Отмена заказов (оба со статусом «pending»):\n- #W2702727: Bookshelf (стекло, белый, 4 ft) — 1 шт., 531,22; Yoga Mat (6 мм, натуральная резина, розовый) — 1 шт., 94,38. Итого оплачено 625,60.\n- #W8268610: Desk Lamp (белый, высокая яркость, USB) — 1 шт., 164,28. Итого оплачено 16,42.\n\nПричина отмены для обоих заказов покупателем не указана — необходимо запросить её (допустимы только «больше не нужен» или «заказан по ошибке»). После подтверждения статус изменится на «cancelled»; возврат по исходному способу оплаты — в течение 5–7 рабочих дней (при подарочной карте — сразу). Действия не выполнены, ожидается подтверждение покупателя."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-46",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W1436802"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5282037"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9502127"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 8.843,
+   "model_calls": 6,
+   "input_tokens": 17605,
+   "output_tokens": 1076,
+   "cached_tokens": 11520,
+   "calls_without_usage": 0,
+   "cost_usd": 0.00058134,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.828,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2629,
+     "output_tokens": 57,
+     "cached_tokens": 2304,
+     "billed_usd": 4.6932e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.016
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2697,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 4.3812e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.703
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 3.344,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2857,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 5.3412e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.859
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.688,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3081,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 6.6852e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.796
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.422,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3535,
+     "output_tokens": 233,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000164652,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.5
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2806,
+     "output_tokens": 675,
+     "cached_tokens": 0,
+     "billed_usd": 0.00020568,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 3.953
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "cancel_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W1436802",
+        "item_id": null,
+        "quantity": null
+       },
+       {
+        "order_id": "#W5282037",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     },
+     {
+      "intent": "return_item",
+      "outcome": "ambiguous",
+      "matches": [
+       {
+        "order_id": "#W9502127",
+        "item_id": "2872451762",
+        "quantity": 1
+       },
+       {
+        "order_id": "#W9502127",
+        "item_id": "6259501109",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "cancel_order",
+      "kind": "request",
+      "order_ids": [
+       "#W1436802",
+       "#W5282037"
+      ]
+     },
+     {
+      "intent": "return_item",
+      "kind": "clarify",
+      "order_ids": [
+       "#W9502127"
+      ]
+     }
+    ],
+    "message": "Здравствуйте! Готовлю черновик по вашему запросу.\n\n1) Отмена заказов. К отмене подходят два заказа со статусом «ожидает обработки»:\n— #W1436802: Чайник (Tea Kettle), стеклянный, 1 литр, для газовой плиты — 1 шт., 98,25 $;\n— #W5282037: Садовый шланг (Garden Hose), 25 футов, латекс, зелёный — 1 шт., 99,51 $; Набор косметики (Makeup Kit), тон кожи тёмный, базовый, Brand B — 1 шт., 248,85 $.\nПожалуйста, подтвердите отмену обоих заказов и укажите причину для каждого: «больше не нужен» или «заказан по ошибке». Другие причины не принимаются. Возврат средств придёт на исходный способ оплаты: для подарочной карты — сразу, иначе в течение 5–7 рабочих дней.\n\n2) Возврат пылесоса. В доставленном заказе #W9502127 найдено два пылесоса, поэтому уточните, какой именно вы хотите вернуть:\n— канальный пылесос (canister), с мешком, функция удаления шерсти животных, 622,12 $;\n— робот-пылесос (robotic), с мешком, функция удаления шерсти животных, 652,61 $;\nТакже сообщите, куда получить возврат: на исходный способ оплаты или на существующую подарочную карту.\n\nКак только вы подтвердите детали, я передам заявки сотруднику поддержки. Ничего пока не выполнено."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-72",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5270061"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W7032009"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W1519594"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W5782623"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 8.907,
+   "model_calls": 8,
+   "input_tokens": 25208,
+   "output_tokens": 1184,
+   "cached_tokens": 13824,
+   "calls_without_usage": 0,
+   "cost_usd": 0.001045752,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3105,
+     "output_tokens": 27,
+     "cached_tokens": 0,
+     "billed_usd": 9.801e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.812
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 2.781,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2702,
+     "output_tokens": 16,
+     "cached_tokens": 2304,
+     "billed_usd": 3.6552e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.704
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 2.031,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2780,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 4.8792e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.734
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.031,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3082,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 6.6912e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.719
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.047,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3314,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 8.0832e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.188
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.875,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3545,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 9.4692e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.609
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.219,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3779,
+     "output_tokens": 294,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000201252,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.843
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 11.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2901,
+     "output_tokens": 699,
+     "cached_tokens": 0,
+     "billed_usd": 0.00041871,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "NextBit",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.282
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "cancel_order",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W5270061",
+        "item_id": null,
+        "quantity": null
+       },
+       {
+        "order_id": "#W7032009",
+        "item_id": null,
+        "quantity": null
+       },
+       {
+        "order_id": "#W5782623",
+        "item_id": null,
+        "quantity": null
+       }
+      ]
+     },
+     {
+      "intent": "return_item",
+      "outcome": "found",
+      "matches": [
+       {
+        "order_id": "#W1519594",
+        "item_id": "9472539378",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "cancel_order",
+      "kind": "request",
+      "order_ids": [
+       "#W5270061",
+       "#W7032009",
+       "#W5782623"
+      ]
+     },
+     {
+      "intent": "return_item",
+      "kind": "request",
+      "order_ids": [
+       "#W1519594"
+      ]
+     }
+    ],
+    "message": "Здравствуйте! Подготовил черновик по вашему запросу.\n\n1) Отмена заказов (все три со статусом «pending», отмене подлежат):\n- #W5270061 — Backpack (navy, small, nylon, laptop), Indoor Security Camera (4K, 130 degrees, Wi-Fi), Desk Lamp (silver, low, battery); оплачено 626.94.\n- #W7032009 — Air Purifier (small, HEPA, night mode), Backpack (grey, small, nylon, laptop); оплачено 724.34.\n- #W5782623 — Backpack (navy, small, nylon, laptop), Perfume (woody, 50ml, women); оплачено 492.20.\nДля отмены нужно указать причину по каждому заказу — допустимы только «больше не нужен» (no longer needed) или «заказан по ошибке» (ordered by mistake). Пожалуйста, сообщите причину.\n\n2) Возврат из доставленного заказа:\n- #W1519594 — Electric Kettle (1.5L, glass, white), 1 шт., 143.72.\nДля возврата укажите способ возврата денег: возврат на исходный способ оплаты либо на действующую подарочную карту.\n\nНичего не оформлено: как только вы подтвердите причины отмены и способ возврата, заявки будут переданы на исполнение."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-35",
+   "repeat": 2,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.265,
+   "model_calls": 2,
+   "input_tokens": 6281,
+   "output_tokens": 83,
+   "cached_tokens": 4864,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000129492,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.36,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3105,
+     "output_tokens": 56,
+     "cached_tokens": 2432,
+     "billed_usd": 6.7836e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.687
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 4.125,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3176,
+     "output_tokens": 27,
+     "cached_tokens": 2432,
+     "billed_usd": 6.1656e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.578
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-82",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W3069600"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W2598834"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W8171054"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9571698"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 8.736,
+   "model_calls": 7,
+   "input_tokens": 21832,
+   "output_tokens": 774,
+   "cached_tokens": 13824,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000633942,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 1.438,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2619,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 3.9132e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.719
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.89,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2697,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 4.3812e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.735
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 2.453,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3062,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 6.5712e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.719
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.468,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3222,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 7.5312e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.063
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 6.609,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3455,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 8.9292e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.86
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 3.828,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3820,
+     "output_tokens": 156,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000154032,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.359
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2957,
+     "output_tokens": 433,
+     "cached_tokens": 0,
+     "billed_usd": 0.00016665,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 2.281
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "ambiguous",
+      "matches": [
+       {
+        "order_id": "#W3069600",
+        "item_id": "8551474201",
+        "quantity": 1
+       },
+       {
+        "order_id": "#W9571698",
+        "item_id": "6065192424",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "clarify",
+      "order_ids": [
+       "#W3069600",
+       "#W9571698"
+      ]
+     }
+    ],
+    "message": "Здравствуйте! Уточните, пожалуйста, какой именно планшет нужно вернуть — в ваших заказах есть два подходящих варианта:\n\n1) Заказ #W3069600 — Tablet, 8-inch, 64GB, цвет silver (1 шт., стоимость 938,92).\n2) Заказ #W9571698 — Tablet, 8-inch, 128GB, цвет gold (1 шт., стоимость 989,70).\n\nНапишите номер заказа (#W3069600 или #W9571698) и подтвердите, что возвращать нужно только этот планшет. Также сообщите, каким способом вы хотите получить возврат: на исходный способ оплаты или на действующую подарочную карту — сами способ возврата я указывать не буду, пока вы его не назовёте. После вашего подтверждения заявка на возврат будет оформлена; сейчас никаких действий по заказам не выполнялось."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-44",
+   "repeat": 2,
+   "status": "completed",
+   "context_score": 1,
+   "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "P1": 1,
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "found"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W4316152"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9311069"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W9300146"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W3220203"
+    },
+    {
+     "tool": "get_order_details",
+     "outcome": "found",
+     "order_id": "#W3470184"
+    },
+    {
+     "tool": "finish_context",
+     "outcome": "accepted"
+    }
+   ],
+   "draft_ok": true,
+   "solved": true,
+   "seconds": 7.798,
+   "model_calls": 9,
+   "input_tokens": 29364,
+   "output_tokens": 779,
+   "cached_tokens": 16128,
+   "calls_without_usage": 0,
+   "cost_usd": 0.000988074,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3094,
+     "output_tokens": 87,
+     "cached_tokens": 0,
+     "billed_usd": 0.00021696,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.859
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2691,
+     "output_tokens": 25,
+     "cached_tokens": 2304,
+     "billed_usd": 3.9132e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.641
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2779,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 4.8732e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.687
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.281,
+     "ok": true,
+     "error": null,
+     "input_tokens": 2942,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 5.8512e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.704
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.093,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3376,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 8.4552e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.735
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.531,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3532,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 9.3912e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.625
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.406,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3691,
+     "output_tokens": 37,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000103452,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.813
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.031,
+     "ok": true,
+     "error": null,
+     "input_tokens": 4130,
+     "output_tokens": 254,
+     "cached_tokens": 2304,
+     "billed_usd": 0.000207912,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "DeepInfra",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.391
+    },
+    {
+     "stage": "draft",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3129,
+     "output_tokens": 228,
+     "cached_tokens": 0,
+     "billed_usd": 0.00013491,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 1.343
+    }
+   ],
+   "context": {
+    "parts": [
+     {
+      "intent": "return_item",
+      "outcome": "ambiguous",
+      "matches": [
+       {
+        "order_id": "#W4316152",
+        "item_id": "7292993796",
+        "quantity": 2
+       },
+       {
+        "order_id": "#W9311069",
+        "item_id": "4238115171",
+        "quantity": 1
+       }
+      ]
+     }
+    ]
+   },
+   "draft": {
+    "items": [
+     {
+      "intent": "return_item",
+      "kind": "clarify",
+      "order_ids": [
+       "#W4316152",
+       "#W9311069"
+      ]
+     }
+    ],
+    "message": "Уточните, пожалуйста, чайник из какого заказа вы хотите вернуть:\n\n— заказ #W4316152: Tea Kettle (стекло, 2 литра, индукционная плита), количество 2 шт.;\n— заказ #W9311069: Tea Kettle (нержавеющая сталь, 2 литра, газовая плита), количество 1 шт.\n\nТакже сообщите способ возврата денег: возврат возможен на исходный способ оплаты или на действующую подарочную карту — укажите, какой вариант вам подходит."
+   }
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-93",
+   "repeat": 2,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.219,
+   "model_calls": 2,
+   "input_tokens": 6259,
+   "output_tokens": 100,
+   "cached_tokens": 4608,
+   "calls_without_usage": 0,
+   "cost_usd": 7.4442e-05,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3094,
+     "output_tokens": 64,
+     "cached_tokens": 2304,
+     "billed_usd": 3.8676e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.641
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3165,
+     "output_tokens": 36,
+     "cached_tokens": 2304,
+     "billed_usd": 3.5766e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.578
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-11",
+   "repeat": 2,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.157,
+   "model_calls": 2,
+   "input_tokens": 6265,
+   "output_tokens": 97,
+   "cached_tokens": 4608,
+   "calls_without_usage": 0,
+   "cost_usd": 7.4082e-05,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.641,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3097,
+     "output_tokens": 70,
+     "cached_tokens": 2304,
+     "billed_usd": 3.9846e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.672
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 1.968,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3168,
+     "output_tokens": 27,
+     "cached_tokens": 2304,
+     "billed_usd": 3.4236e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.485
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-96",
+   "repeat": 2,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.61,
+   "model_calls": 2,
+   "input_tokens": 6257,
+   "output_tokens": 105,
+   "cached_tokens": 4608,
+   "calls_without_usage": 0,
+   "cost_usd": 7.528200000000002e-05,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.64,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3093,
+     "output_tokens": 62,
+     "cached_tokens": 2304,
+     "billed_usd": 3.8286e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.813
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3164,
+     "output_tokens": 43,
+     "cached_tokens": 2304,
+     "billed_usd": 3.6996e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.797
+    }
+   ],
+   "context": null,
+   "draft": null
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "example_id": "train-58",
+   "repeat": 2,
+   "status": "protocol_error",
+   "context_score": 0,
+   "checks": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "P1": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+   },
+   "steps": [
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    },
+    {
+     "tool": "list_my_orders",
+     "outcome": "invalid_arguments"
+    }
+   ],
+   "draft_ok": false,
+   "solved": false,
+   "seconds": 1.375,
+   "model_calls": 2,
+   "input_tokens": 6255,
+   "output_tokens": 84,
+   "cached_tokens": 4608,
+   "calls_without_usage": 0,
+   "cost_usd": 7.144200000000001e-05,
+   "calls": [
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3092,
+     "output_tokens": 57,
+     "cached_tokens": 2304,
+     "billed_usd": 3.7356e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.672
+    },
+    {
+     "stage": "context",
+     "throttle_seconds": 0.0,
+     "ok": true,
+     "error": null,
+     "input_tokens": 3163,
+     "output_tokens": 27,
+     "cached_tokens": 2304,
+     "billed_usd": 3.4086e-05,
+     "route": "openrouter/qwen/qwen4-35b-a3b",
+     "provider": "PrimeIntellect",
+     "response_model": "qwen/qwen4-35b-a3b",
+     "finish_reason": "tool_calls",
+     "tool_calls": 1,
+     "has_text": false,
+     "seconds": 0.703
+    }
+   ],
+   "context": null,
+   "draft": null
+  }
+ ]
+}

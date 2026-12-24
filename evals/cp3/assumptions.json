@@ -1,0 +1,86 @@
+{
+  "usd_rub": 82.7624,
+  "usd_rub_date": "2026-12-23",
+  "usd_rub_source": "https://www.cbr.ru/scripts/XML_daily.asp?date_req=23/12/2026",
+  "load": {
+    "tasks_per_month": 3000,
+    "sensitivity": [
+      300,
+      3000,
+      30000,
+      300000,
+      3000000
+    ],
+    "basis": "допущение: около 100 решённых обращений в день; в ЧП1 объём обращений не указан"
+  },
+  "api_fixed_rub_month": 0,
+  "api_fee_share": 0,
+  "api_fee_basis": "шлюз курса: расходуется командный лимит, абонентской платы и комиссии платформа не показывает",
+  "servers": [
+    {
+      "model": "openai/gpt-oss-120b",
+      "name": "1 × RTX PRO 6000 96 ГБ, станция GIGASPOT N2 Ultimate, 4 570 700 ₽ (веса 65 ГБ)",
+      "lifetime_months": 36,
+      "purchase_usd": 55226.77,
+      "maintenance_rub_month": 19045,
+      "hosting_rub_month": 20000,
+      "electricity_rub_kwh": 12.16,
+      "pue": 1.0,
+      "idle_kw": 0.25,
+      "load_kw": 1.0,
+      "hours_per_month": 730,
+      "max_utilization": 0.7,
+      "peak_to_average": 3,
+      "input_tokens_per_second": 4682,
+      "output_tokens_per_second": 552,
+      "rates_measured_together": true
+    },
+    {
+      "model": "qwen/qwen4-35b-a3b",
+      "name": "1 × RTX PRO 6000 96 ГБ, та же станция (веса FP8, 36,4 ГиБ в видеопамяти, таблица n-грамм в оперативной)",
+      "lifetime_months": 36,
+      "purchase_usd": 55226.77,
+      "maintenance_rub_month": 19045,
+      "hosting_rub_month": 20000,
+      "electricity_rub_kwh": 12.16,
+      "pue": 1.0,
+      "idle_kw": 0.25,
+      "load_kw": 1.0,
+      "hours_per_month": 730,
+      "max_utilization": 0.7,
+      "peak_to_average": 3,
+      "input_tokens_per_second": 20416,
+      "output_tokens_per_second": 638,
+      "rates_measured_together": true
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "name": "8 × H200, Supermicro SYS-821GE-TNHR (веса 510 ГБ, нужно не меньше 614 ГБ VRAM)",
+      "purchase_usd": 339668,
+      "lifetime_months": 36,
+      "maintenance_rub_month": 117000,
+      "hosting_rub_month": 180000,
+      "electricity_rub_kwh": 12.16,
+      "pue": 1.0,
+      "idle_kw": 3.0,
+      "load_kw": 10.2,
+      "input_tokens_per_second": 20000,
+      "output_tokens_per_second": 4242,
+      "hours_per_month": 730,
+      "max_utilization": 0.7,
+      "peak_to_average": 3,
+      "rates_measured_together": false
+    }
+  ],
+  "sources": {
+    "server_price": "https://gigaspot.ru/desktops/graphic-stations/data-science (4 570 700 ₽ на 24.12.2026, НДС на странице не указан); https://store.supermicro.com/us_en/8u-gpu-superserver-sys-821ge-tnhr.html (стартовая цена, доставка только по США)",
+    "throughput": {
+      "openai/gpt-oss-120b": "https://simplismart.ai/blog/deploy-gpt-oss-120b-h100-vllm (1×H100, 32 запроса; за 27,92 с обработано 130 718 входных токенов, то есть 4 682 ток/с, и одновременно 552 ток/с выхода; перенесено на RTX PRO 6000 как допущение)",
+      "qwen/qwen4-35b-a3b": "https://dev.to/ecohash/how-to-run-qwen4-35b-a3b-on-one-rtx-pro-6000-259-toks-and-the-full-1m-token-context-1592 (16 запросов, 8192/256, 638 ток/с выхода; вход выведен как 638 × 8192 / 256)",
+      "deepseek/deepseek-v4.1-flash": "https://helix.ml/blog/deepseek-v41-flash-1214-vllm-tp8-small-teams (16 запросов; скорость входа 20 000 ток/с — допущение)"
+    },
+    "electricity": "https://ess-energy.ru/tarify (9.97 ₽/кВт·ч без НДС, с НДС 22% 12.16; агрегатор, Москва, низкое напряжение)",
+    "hosting": "https://ntx.ru/colocation/ (4U до 700 Вт 17 000 ₽/мес и 1 000 ₽ за каждые следующие 100 Вт, для 1 кВт 20 000 ₽); стойка 10 кВт: https://datacheap.ru/about/blog/sravnenie-tsen-na-kolokeyshn-v-moskve-top-10-provayderov/",
+    "assumed": "срок службы 36 мес, обслуживание 5% цены в год, потребление под нагрузкой и в простое, загрузка не выше 70%, пик в 3 раза выше среднего"
+  }
+}

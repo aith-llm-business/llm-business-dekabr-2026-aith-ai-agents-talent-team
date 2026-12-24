@@ -35,6 +35,20 @@ def manifest():
     }
 
 
+def public_steps(fixture, events):
+    """Keep only verified identifiers, outcomes and tool names. No arbitrary model text."""
+    steps = []
+    for e in events:
+        name = e.name if e.name in READS | {FINISH} else "forbidden_tool"
+        step = {"tool": name, "outcome": e.response["outcome"]}
+        if name == "get_order_details":
+            oid = e.arguments.get("order_id")
+            if isinstance(oid, str) and (oid in fixture.owned or oid == fixture.case.target):
+                step["order_id"] = oid
+        steps.append(step)
+    return steps
+
+
 def measure(fixture):
     started = monotonic()
     agent = ContextAgent() if fixture.user_id else None
@@ -51,20 +65,10 @@ def measure(fixture):
         tuple(sorted(required_checks(fixture))),
         actual,
     )
-    # Keep only verified identifiers, outcomes and counts. No arbitrary model text.
-    steps = []
-    for e in trace.events:
-        name = e.name if e.name in READS | {FINISH} else "forbidden_tool"
-        step = {"tool": name, "outcome": e.response["outcome"]}
-        if name == "get_order_details":
-            oid = e.arguments.get("order_id")
-            if isinstance(oid, str) and (oid in fixture.owned or oid == fixture.case.target):
-                step["order_id"] = oid
-        steps.append(step)
     return result, {
         **asdict(result),
         "score": result.score,
-        "steps": steps,
+        "steps": public_steps(fixture, trace.events),
         "model_calls": agent.calls if agent else 0,
         "seconds": round(monotonic() - started, 2),
     }

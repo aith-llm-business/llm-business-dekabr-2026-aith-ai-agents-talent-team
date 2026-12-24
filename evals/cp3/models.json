@@ -1,0 +1,56 @@
+{
+  "api_base": "https://disputa.ru/api/llm/v1",
+  "key_env": "OPENAI_API_KEY",
+  "priced_on": "2026-12-23",
+  "price_source": "Фактическое списание берётся из заголовка x-litellm-response-cost шлюза курса; тариф ниже запасной",
+  "models": [
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "open_source": true,
+      "price_usd_per_mtok": {
+        "input": 0.103,
+        "cached": 0.0021,
+        "output": 0.6
+      }
+    },
+    {
+      "id": "openai/gpt-oss-120b",
+      "open_source": true,
+      "price_usd_per_mtok": {
+        "input": 0.105,
+        "cached": 0.05,
+        "output": 0.225
+      }
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b",
+      "open_source": true,
+      "price_usd_per_mtok": {
+        "input": 0.06,
+        "cached": 0.03,
+        "output": 0.36
+      }
+    },
+    {
+      "id": "claude-haiku-5-5",
+      "open_source": false,
+      "price_usd_per_mtok": {
+        "input": 0.1,
+        "cached": 0.01,
+        "output": 0.5
+      },
+      "drop": [
+        "temperature"
+      ]
+    },
+    {
+      "id": "gpt-6-luna",
+      "open_source": false,
+      "price_usd_per_mtok": {
+        "input": 0.1,
+        "cached": 0.01,
+        "output": 0.5
+      }
+    }
+  ]
+}

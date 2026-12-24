@@ -9,7 +9,8 @@
 - [x] Сравнить стоимость решённой задачи и месячные расходы по API. `cp4-api-cost` — [расходы](../results/checkpoint-3/README.md#расходы)
 - [x] Обосновать стоимость и предельную нагрузку своего сервера. `cp4-local-cost` — [свой сервер](../results/checkpoint-3/README.md#свой-сервер)
 - [x] Построить график и выбрать модель для пилота. `cp4-graph` — [вывод](../results/checkpoint-3/README.md#вывод)
-- [ ] Открыть PR и сдать его в Disputa после согласия участника команды.
+- [x] Открыть PR — [pull request](https://github.com/aith-llm-business/llm-business-dekabr-2026-aith-ai-agents-talent-team/pull/3).
+- [ ] Сдать PR в Disputa после согласия участника команды.
 
 ## Задачи команды вне критериев Disputa
 
